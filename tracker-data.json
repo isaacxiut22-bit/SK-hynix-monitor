@@ -3149,32 +3149,32 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-11-28T17:07:58Z",
-      "lastAttemptAt": "2026-11-28T17:07:58Z",
+      "lastSuccessAt": "2026-11-28T22:03:53Z",
+      "lastAttemptAt": "2026-11-28T22:03:53Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-11-28T17:07:58Z",
-      "lastAttemptAt": "2026-11-28T17:07:58Z",
+      "lastSuccessAt": "2026-11-28T22:03:53Z",
+      "lastAttemptAt": "2026-11-28T22:03:53Z",
       "outcome": "success",
       "summary": "16 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-11-28T17:07:58Z",
-      "lastAttemptAt": "2026-11-28T17:07:58Z",
+      "lastSuccessAt": "2026-11-28T22:03:53Z",
+      "lastAttemptAt": "2026-11-28T22:03:53Z",
       "outcome": "success",
       "summary": "27 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-11-28T17:07:58Z",
-      "lastAttemptAt": "2026-11-28T17:07:58Z",
-      "outcome": "partial",
-      "summary": "19/21 public listing pages retrieved across 16/18 firms; 2 SK hynix listing matches; 2 page failures. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-11-28T22:03:53Z",
+      "lastAttemptAt": "2026-11-28T22:03:53Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-11-28T17:07:58Z",
-      "lastAttemptAt": "2026-11-28T17:07:58Z",
+      "lastSuccessAt": "2026-11-28T22:03:53Z",
+      "lastAttemptAt": "2026-11-28T22:03:53Z",
       "outcome": "success",
       "summary": "46 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 45 rejected by keyword filter; 0 feed failures. Leads require review."
     }
@@ -3183,7 +3183,7 @@
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-11-28T17:07:58Z",
+    "lastAttemptAt": "2026-11-28T22:03:53Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
