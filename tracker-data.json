@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "webalert-feeb356a92742cab",
+      "tracker": "solicitations",
+      "title": "Micron, Samsung and SK Hynix DRAM Price-Fixing Class Action Lawsuit",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "category": "Other Litigation",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "A federal judge has allowed a proposed DRAM price-fixing class action against Samsung, SK Hynix and Micron to advance after finding that buyers ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://www.attorneystimes.com/micron-samsung-and-sk-hynix-dram-price-fixing-class-action-lawsuit/"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-a577c9fb50881940",
       "tracker": "solicitations",
       "title": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM ...",
@@ -94,13 +115,13 @@
       "category": "Securities",
       "status": "Unverified solicitation lead",
       "forum": "Public announcement or media report",
-      "firm": "Business Wire",
-      "summary": "Investor Alert: Robbins LLP Informs Investors of the SK Hynix Inc. Class Action Lawsuit Business Wire Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "firm": "FinancialContent",
+      "summary": "Investor Alert: Robbins LLP Informs Investors of the SK Hynix Inc. Class Action Lawsuit FinancialContent Check the original publication for a direct client solicitation; a news article does not prove a filing.",
       "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
       "sources": [
         {
           "label": "News/press-release source via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZHZhT2RaS1JtWEI2RGxxcWpGQUZFWFRoLVJkUVdEdDJIWmY3dldyazZ2R3dLNFVsYUVqTFJjd2hLQi1pMDdqY1BiTXhWOGx4ZzlTUFpPZU5EMkp0cUZDNWZBd0xzTUtZUlN0REV5SEV6emRESGtsdmRDakF2TnFlUWgySUhUSjVmbVFabGpxcGE5NFJvWml1N3N3Y0hJVHlrU2hfNXVySm1jdnJGRnF0dXJIaEFIeGlfbTBWbkxmSFFOOFNUMUN3UmxKWHdDd01oVV9fWnFha0wxNWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEt3MlpWMWd3WXpvWXgzUlpZVUFIdWQ4QkdHOUpkcnFZYXFMaEx2b2MxR1k0RElCb2U2VTBJeGJsU05jd0JkLXFtcEJmZXR6MU8taUZkTXplaG9ZTjB2OVVzbGFNOUM3bTF4T3pIcnYyUFNDQktLSDJraFBHellpdEJxdU5OTlNobWpUZksyd1RaUFNtT0h2M2ota1IybWl0M3I2UlhORkM0N0RnQTRaUlBDdGJkMXhGTW9hNnRfcHREVlRtYnhzeFAxRnVPLTdyUXE2ZF9QdkdDeUlqN0E?oc=5"
         }
       ],
       "baseline": false
@@ -3149,41 +3170,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-11-29T04:20:44Z",
-      "lastAttemptAt": "2026-11-29T04:20:44Z",
-      "outcome": "partial",
-      "summary": "80 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2026-11-29T17:08:20Z",
+      "lastAttemptAt": "2026-11-29T17:08:20Z",
+      "outcome": "success",
+      "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-11-29T04:20:44Z",
-      "lastAttemptAt": "2026-11-29T04:20:44Z",
+      "lastSuccessAt": "2026-11-29T17:08:20Z",
+      "lastAttemptAt": "2026-11-29T17:08:20Z",
       "outcome": "success",
       "summary": "14 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-11-29T04:20:44Z",
-      "lastAttemptAt": "2026-11-29T04:20:44Z",
-      "outcome": "success",
-      "summary": "26 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-11-29T17:08:20Z",
+      "lastAttemptAt": "2026-11-29T17:08:20Z",
+      "outcome": "partial",
+      "summary": "21 matched records; 1 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-11-29T04:20:44Z",
-      "lastAttemptAt": "2026-11-29T04:20:44Z",
-      "outcome": "success",
-      "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-11-29T17:08:20Z",
+      "lastAttemptAt": "2026-11-29T17:08:20Z",
+      "outcome": "partial",
+      "summary": "19/21 public listing pages retrieved across 16/18 firms; 2 SK hynix listing matches; 2 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-11-29T04:20:44Z",
-      "lastAttemptAt": "2026-11-29T04:20:44Z",
+      "lastSuccessAt": "2026-11-29T17:08:20Z",
+      "lastAttemptAt": "2026-11-29T17:08:20Z",
       "outcome": "success",
-      "summary": "27 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 26 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "34 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 33 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-11-29T04:20:44Z",
+    "lastAttemptAt": "2026-11-29T17:08:20Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
