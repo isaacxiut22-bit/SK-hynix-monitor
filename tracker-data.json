@@ -22,6 +22,27 @@
       "baseline": false
     },
     {
+      "id": "news-27e5975d84069c78",
+      "tracker": "solicitations",
+      "title": "SK hynix Inc. (SKHY) Investigation: Bronstein, Gewirtz & Grossman",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "category": "Other Litigation",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "The National Law Review",
+      "summary": "SK hynix Inc. (SKHY) Investigation: Bronstein, Gewirtz & Grossman The National Law Review Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjlTYUJSTVh6UUczMTZ4Mnl1VUh2VjNlWERBZTFKSUExcVRvZkJrekFmcjExa2xWVVEzSmtVRUllT1BmTWd2TUNuQ1NrdWdsSXRTVXZ6NGdHMXptajNYZml2MUpEd2NMLWJ0VHJ2LWV5cWFKX0djT3lQeU1VUldhaS1oQVZEeWQxazRDNWNPazI2MG9qTVF6elBjbm1pOFNYWkFIeDJmUjhHVDFBWncwdTdJeHZDQQ?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-a577c9fb50881940",
       "tracker": "solicitations",
       "title": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM ...",
@@ -1719,6 +1740,27 @@
       "baseline": false
     },
     {
+      "id": "news-457a59ffffe8d4b4",
+      "tracker": "solicitations",
+      "title": "Storage manufacturer SK hynix raided by South Korean regulators — investigation into supplier FADU intensifies",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2024-05-08",
+      "firstSeen": "2026-11-29",
+      "category": "Other Litigation",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "Tom's Hardware",
+      "summary": "Storage manufacturer SK hynix raided by South Korean regulators — investigation into supplier FADU intensifies Tom's Hardware Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmNLMDBQZDd0S0tMNENYMmU1S0cwNmZsUHh6Y2l4bEZRalRSOW51aTg5cUFvb2h1bFRFTzNlMkUzUWxHUjk3RUw2S3pBUTMtdTJPWjI3aFE5bkVENVBHcmx1M1N3VTJ4Y2pHMkV2QXA1QnpQeFBjV19ILXNZaEl3a2VNSUhsQWNScm5EUFhsd2dIR3h0eTdBVjBvN3FMTXV4TmlfaTd1a1FRSVVoVDZrYVBkZ3U3bk5tWVd6ZzFCVkE1cFJtaWJuSkFvRUo4MjRJNzR0a19Wei1rcGF3QVpnS2V2RGZUM2FqY29OcTFOdmhQTmlhb29GWFV3?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "cl-63569464",
       "tracker": "cases",
       "title": "SK Hynix Inc. v. Longhorn IP LLC",
@@ -3170,41 +3212,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-11-29T17:08:20Z",
-      "lastAttemptAt": "2026-11-29T17:08:20Z",
-      "outcome": "success",
-      "summary": "80 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-11-29T22:07:30Z",
+      "lastAttemptAt": "2026-11-29T22:07:30Z",
+      "outcome": "partial",
+      "summary": "41 matched records; 1 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-11-29T17:08:20Z",
-      "lastAttemptAt": "2026-11-29T17:08:20Z",
+      "lastSuccessAt": "2026-11-29T22:07:30Z",
+      "lastAttemptAt": "2026-11-29T22:07:30Z",
       "outcome": "success",
-      "summary": "14 matched records; 0 source failures. Leads require review."
+      "summary": "19 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-11-29T17:08:20Z",
-      "lastAttemptAt": "2026-11-29T17:08:20Z",
-      "outcome": "partial",
-      "summary": "21 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2026-11-29T22:07:30Z",
+      "lastAttemptAt": "2026-11-29T22:07:30Z",
+      "outcome": "success",
+      "summary": "27 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-11-29T17:08:20Z",
-      "lastAttemptAt": "2026-11-29T17:08:20Z",
-      "outcome": "partial",
-      "summary": "19/21 public listing pages retrieved across 16/18 firms; 2 SK hynix listing matches; 2 page failures. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-11-29T22:07:30Z",
+      "lastAttemptAt": "2026-11-29T22:07:30Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-11-29T17:08:20Z",
-      "lastAttemptAt": "2026-11-29T17:08:20Z",
+      "lastSuccessAt": "2026-11-29T22:07:30Z",
+      "lastAttemptAt": "2026-11-29T22:07:30Z",
       "outcome": "success",
-      "summary": "34 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 33 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "34 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 32 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-11-29T17:08:20Z",
+    "lastAttemptAt": "2026-11-29T22:07:30Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
