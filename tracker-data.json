@@ -136,13 +136,13 @@
       "category": "Securities",
       "status": "Unverified solicitation lead",
       "forum": "Public announcement or media report",
-      "firm": "FinancialContent",
-      "summary": "Investor Alert: Robbins LLP Informs Investors of the SK Hynix Inc. Class Action Lawsuit FinancialContent Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "firm": "Business Wire",
+      "summary": "Investor Alert: Robbins LLP Informs Investors of the SK Hynix Inc. Class Action Lawsuit Business Wire Check the original publication for a direct client solicitation; a news article does not prove a filing.",
       "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
       "sources": [
         {
           "label": "News/press-release source via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUEt3MlpWMWd3WXpvWXgzUlpZVUFIdWQ4QkdHOUpkcnFZYXFMaEx2b2MxR1k0RElCb2U2VTBJeGJsU05jd0JkLXFtcEJmZXR6MU8taUZkTXplaG9ZTjB2OVVzbGFNOUM3bTF4T3pIcnYyUFNDQktLSDJraFBHellpdEJxdU5OTlNobWpUZksyd1RaUFNtT0h2M2ota1IybWl0M3I2UlhORkM0N0RnQTRaUlBDdGJkMXhGTW9hNnRfcHREVlRtYnhzeFAxRnVPLTdyUXE2ZF9QdkdDeUlqN0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZHZhT2RaS1JtWEI2RGxxcWpGQUZFWFRoLVJkUVdEdDJIWmY3dldyazZ2R3dLNFVsYUVqTFJjd2hLQi1pMDdqY1BiTXhWOGx4ZzlTUFpPZU5EMkp0cUZDNWZBd0xzTUtZUlN0REV5SEV6emRESGtsdmRDakF2TnFlUWgySUhUSjVmbVFabGpxcGE5NFJvWml1N3N3Y0hJVHlrU2hfNXVySm1jdnJGRnF0dXJIaEFIeGlfbTBWbkxmSFFOOFNUMUN3UmxKWHdDd01oVV9fWnFha0wxNWc?oc=5"
         }
       ],
       "baseline": false
@@ -3318,40 +3318,40 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-11-30T17:24:35Z",
-      "lastAttemptAt": "2026-11-30T17:24:35Z",
-      "outcome": "success",
-      "summary": "80 matched records; 0 source failures. Leads require review."
+      "lastAttemptAt": "2026-11-30T22:24:43Z",
+      "outcome": "failed",
+      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
     },
     "solicitations": {
-      "lastSuccessAt": "2026-11-30T17:24:35Z",
-      "lastAttemptAt": "2026-11-30T17:24:35Z",
+      "lastSuccessAt": "2026-11-30T22:24:43Z",
+      "lastAttemptAt": "2026-11-30T22:24:43Z",
       "outcome": "success",
-      "summary": "16 matched records; 0 source failures. Leads require review."
+      "summary": "19 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-11-30T17:24:35Z",
-      "lastAttemptAt": "2026-11-30T17:24:35Z",
+      "lastSuccessAt": "2026-11-30T22:24:43Z",
+      "lastAttemptAt": "2026-11-30T22:24:43Z",
       "outcome": "success",
-      "summary": "31 matched records; 0 source failures. Leads require review."
+      "summary": "26 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-11-30T17:24:35Z",
-      "lastAttemptAt": "2026-11-30T17:24:35Z",
+      "lastSuccessAt": "2026-11-30T22:24:43Z",
+      "lastAttemptAt": "2026-11-30T22:24:43Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-11-30T17:24:35Z",
-      "lastAttemptAt": "2026-11-30T17:24:35Z",
+      "lastSuccessAt": "2026-11-30T22:24:43Z",
+      "lastAttemptAt": "2026-11-30T22:24:43Z",
       "outcome": "success",
-      "summary": "38 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 38 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "46 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 46 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-11-30T17:24:35Z",
-    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-11-30T22:24:43Z",
+    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. Federal CourtListener docket search inactive; add COURTLISTENER_TOKEN. State trial-court filing portals are not automatically searched."
   }
 }
