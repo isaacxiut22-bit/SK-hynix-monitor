@@ -3317,41 +3317,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-11-30T04:40:18Z",
-      "lastAttemptAt": "2026-11-30T04:40:18Z",
+      "lastSuccessAt": "2026-11-30T17:24:35Z",
+      "lastAttemptAt": "2026-11-30T17:24:35Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-11-30T04:40:18Z",
-      "lastAttemptAt": "2026-11-30T04:40:18Z",
+      "lastSuccessAt": "2026-11-30T17:24:35Z",
+      "lastAttemptAt": "2026-11-30T17:24:35Z",
       "outcome": "success",
-      "summary": "19 matched records; 0 source failures. Leads require review."
+      "summary": "16 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-11-30T04:40:18Z",
-      "lastAttemptAt": "2026-11-30T04:40:18Z",
+      "lastSuccessAt": "2026-11-30T17:24:35Z",
+      "lastAttemptAt": "2026-11-30T17:24:35Z",
       "outcome": "success",
-      "summary": "26 matched records; 0 source failures. Leads require review."
+      "summary": "31 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-11-30T04:40:18Z",
-      "lastAttemptAt": "2026-11-30T04:40:18Z",
+      "lastSuccessAt": "2026-11-30T17:24:35Z",
+      "lastAttemptAt": "2026-11-30T17:24:35Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-11-30T04:40:18Z",
-      "lastAttemptAt": "2026-11-30T04:40:18Z",
+      "lastSuccessAt": "2026-11-30T17:24:35Z",
+      "lastAttemptAt": "2026-11-30T17:24:35Z",
       "outcome": "success",
-      "summary": "36 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 34 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "38 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 38 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-11-30T04:40:18Z",
+    "lastAttemptAt": "2026-11-30T17:24:35Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
