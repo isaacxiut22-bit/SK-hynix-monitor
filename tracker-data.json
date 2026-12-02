@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "webalert-0ee91d640b78d8ea",
+      "tracker": "solicitations",
+      "title": "SK hynix Inc. Investigation – SKHY – Potential Investor Claims",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "SK hynix Inc. (NASDAQ: SKHY) investors who purchased may have claims over alleged misleading statements or omissions. Review the investigation and ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://suewallst.com/investigations/sk-hynix-inc-investigation-skhy"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "news-8f977fae007ccf6b",
       "tracker": "solicitations",
       "title": "SKHY Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against SK Hynix Inc.",
@@ -3360,41 +3381,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-01T22:58:18Z",
-      "lastAttemptAt": "2026-12-01T22:58:18Z",
+      "lastSuccessAt": "2026-12-02T02:39:33Z",
+      "lastAttemptAt": "2026-12-02T02:39:33Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-01T22:58:18Z",
-      "lastAttemptAt": "2026-12-01T22:58:18Z",
+      "lastSuccessAt": "2026-12-02T02:39:33Z",
+      "lastAttemptAt": "2026-12-02T02:39:33Z",
       "outcome": "success",
-      "summary": "14 matched records; 0 source failures. Leads require review."
+      "summary": "12 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-01T22:58:18Z",
-      "lastAttemptAt": "2026-12-01T22:58:18Z",
+      "lastSuccessAt": "2026-12-02T02:39:33Z",
+      "lastAttemptAt": "2026-12-02T02:39:33Z",
       "outcome": "success",
-      "summary": "25 matched records; 0 source failures. Leads require review."
+      "summary": "19 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-01T22:58:18Z",
-      "lastAttemptAt": "2026-12-01T22:58:18Z",
+      "lastSuccessAt": "2026-12-02T02:39:33Z",
+      "lastAttemptAt": "2026-12-02T02:39:33Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-01T22:58:18Z",
-      "lastAttemptAt": "2026-12-01T22:58:18Z",
+      "lastSuccessAt": "2026-12-02T02:39:33Z",
+      "lastAttemptAt": "2026-12-02T02:39:33Z",
       "outcome": "success",
-      "summary": "50 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 49 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "55 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 53 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-01T22:58:18Z",
+    "lastAttemptAt": "2026-12-02T02:39:33Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
