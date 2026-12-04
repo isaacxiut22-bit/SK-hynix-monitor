@@ -611,6 +611,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEp2QjdPbWVDVnBqVzhtZlpNcmxGd1l6NDNyMDNReC1CU0pkYUJUeDhVakNVVHV0Yk52QkpWQ0VXVnRJbTZsUnJqXzNLRDhsUXh5V1RqZlJyZVRxQ1ZVWGtmTW9hSWY4eG43M0pNdnpxTGhrbk9LU3R6T1NyZ1c0am5tV3Q1N0k0NjJzd2I0ZnRjUUVLQ3FtYkZaUFhuMU1JTUM3cEUxbTZLMHp2ZjhIMlN4QzBtWjFDZEduRG8wcHNiTmFJM2lnUXJSMVhPWi1iOXEtc2x1ak9oNjVsQ3gtcVd3dXpyVWJLelk5SjFqdkFyNHBWZzNJSFRMdUJrTTJCTnc?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV2J6SS0yeFBOYjdfdkVXUDN1UWhhSWgyN3VfWE1RWHRsNkxqZFFZSkF4OGpJRm5hUlQ3aTI4TUJjUUxQWEhKd3RNV3BISDJZdHBWT2hvVjUyLXU4Nk5kY241Uy1uVEtkRXVqR0ZFVmVYRndCdmZsNXMxWmNhX1VZS013LURNUHR2LTN1M3U4S0JhVVNqTkhCbllRdmg1dVZFRk5oOTZvY3BtWEd2OElDRno3b2pUUzVkZTNUWUVpUWJabDViSGFHSEo5V01rU0YxN3hUVmgwOUttN2N2eUQwTk1SMUlRZXlSYThzMUhLQkI0VHdqbV9zWjRpNS1kZWhrN1JEVWtvTnk?oc=5"
         }
       ],
       "baseline": true,
@@ -623,6 +627,7 @@
         "news-78e86e3fbcdb2cc1",
         "news-9a6111127075384e",
         "news-b4bb64d4f3192b44",
+        "news-bb66d4d3ec995c7d",
         "news-ebdcee64a6ad18ff",
         "news-eeb128130ac1165d",
         "webalert-805ace89cdd05fc3"
@@ -635,6 +640,7 @@
         "SK hynix Inc. (NASDAQ: SKHY) Securities Fraud Investigation",
         "SK hynix Inc. NASDAQ SKHY Learn More",
         "SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz ...",
+        "SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
         "SKHY Investigation: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP"
       ]
     },
@@ -3435,32 +3441,32 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-04T17:23:03Z",
-      "lastAttemptAt": "2026-12-04T17:23:03Z",
+      "lastSuccessAt": "2026-12-04T22:12:04Z",
+      "lastAttemptAt": "2026-12-04T22:12:04Z",
       "outcome": "partial",
-      "summary": "1 matched records; 2 source failures. Leads require review."
+      "summary": "41 matched records; 1 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-04T17:23:03Z",
-      "lastAttemptAt": "2026-12-04T17:23:03Z",
+      "lastSuccessAt": "2026-12-04T22:12:04Z",
+      "lastAttemptAt": "2026-12-04T22:12:04Z",
       "outcome": "success",
       "summary": "15 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-04T17:23:03Z",
-      "lastAttemptAt": "2026-12-04T17:23:03Z",
+      "lastSuccessAt": "2026-12-04T22:12:04Z",
+      "lastAttemptAt": "2026-12-04T22:12:04Z",
       "outcome": "success",
-      "summary": "26 matched records; 0 source failures. Leads require review."
+      "summary": "29 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-04T17:23:03Z",
-      "lastAttemptAt": "2026-12-04T17:23:03Z",
+      "lastSuccessAt": "2026-12-04T22:12:04Z",
+      "lastAttemptAt": "2026-12-04T22:12:04Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 1 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-04T17:23:03Z",
-      "lastAttemptAt": "2026-12-04T17:23:03Z",
+      "lastSuccessAt": "2026-12-04T22:12:04Z",
+      "lastAttemptAt": "2026-12-04T22:12:04Z",
       "outcome": "success",
       "summary": "58 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 58 rejected by keyword filter; 0 feed failures. Leads require review."
     }
@@ -3469,7 +3475,7 @@
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-04T17:23:03Z",
+    "lastAttemptAt": "2026-12-04T22:12:04Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
