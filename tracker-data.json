@@ -3458,45 +3458,66 @@
         }
       ],
       "baseline": false
+    },
+    {
+      "id": "firm-70d8e27ada34ef8e",
+      "tracker": "solicitations",
+      "title": "SK hynix firm case listing",
+      "entity": "SK hynix / related name (firm listing match; review)",
+      "date": null,
+      "firstSeen": "2026-12-07",
+      "category": "Other Litigation",
+      "status": "Unverified firm website lead",
+      "forum": "Plaintiff-firm public website",
+      "firm": "Pomerantz",
+      "summary": "Company or ticker match found directly on a public plaintiff-firm case/investigation listing. Review the linked page to determine the client solicitation, litigation posture, and case status.",
+      "scope": "Direct listing-page discovery; firm websites may use JavaScript and not expose all entries in HTML.",
+      "sources": [
+        {
+          "label": "Plaintiff-firm website",
+          "url": "https://pomlaw.com/cases-and-investigations/case-viewer/?company=SKHY"
+        }
+      ],
+      "baseline": false
     }
   ],
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-07T17:23:24Z",
-      "lastAttemptAt": "2026-12-07T17:23:24Z",
-      "outcome": "partial",
-      "summary": "60 matched records; 1 source failures. Leads require review."
+      "lastAttemptAt": "2026-12-07T22:23:15Z",
+      "outcome": "failed",
+      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-07T17:23:24Z",
-      "lastAttemptAt": "2026-12-07T17:23:24Z",
+      "lastSuccessAt": "2026-12-07T22:23:15Z",
+      "lastAttemptAt": "2026-12-07T22:23:15Z",
       "outcome": "success",
       "summary": "17 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-07T17:23:24Z",
-      "lastAttemptAt": "2026-12-07T17:23:24Z",
+      "lastSuccessAt": "2026-12-07T22:23:15Z",
+      "lastAttemptAt": "2026-12-07T22:23:15Z",
       "outcome": "success",
-      "summary": "30 matched records; 0 source failures. Leads require review."
+      "summary": "29 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-07T17:23:24Z",
-      "lastAttemptAt": "2026-12-07T17:23:24Z",
-      "outcome": "partial",
-      "summary": "20/21 public listing pages retrieved across 17/18 firms; 1 SK hynix listing matches; 1 page failures. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-07T22:23:15Z",
+      "lastAttemptAt": "2026-12-07T22:23:15Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-07T17:23:24Z",
-      "lastAttemptAt": "2026-12-07T17:23:24Z",
+      "lastSuccessAt": "2026-12-07T22:23:15Z",
+      "lastAttemptAt": "2026-12-07T22:23:15Z",
       "outcome": "success",
-      "summary": "61 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 61 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "73 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 73 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-07T17:23:24Z",
-    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-07T22:23:15Z",
+    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. Federal CourtListener docket search inactive; add COURTLISTENER_TOKEN. State trial-court filing portals are not automatically searched."
   }
 }
