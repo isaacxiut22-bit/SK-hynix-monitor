@@ -3483,32 +3483,32 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-07T17:23:24Z",
-      "lastAttemptAt": "2026-12-08T01:43:10Z",
-      "outcome": "failed",
-      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
+      "lastSuccessAt": "2026-12-08T04:28:45Z",
+      "lastAttemptAt": "2026-12-08T04:28:45Z",
+      "outcome": "success",
+      "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-08T01:43:10Z",
-      "lastAttemptAt": "2026-12-08T01:43:10Z",
+      "lastSuccessAt": "2026-12-08T04:28:45Z",
+      "lastAttemptAt": "2026-12-08T04:28:45Z",
       "outcome": "success",
       "summary": "18 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-08T01:43:10Z",
-      "lastAttemptAt": "2026-12-08T01:43:10Z",
+      "lastSuccessAt": "2026-12-08T04:28:45Z",
+      "lastAttemptAt": "2026-12-08T04:28:45Z",
       "outcome": "success",
       "summary": "29 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-08T01:43:10Z",
-      "lastAttemptAt": "2026-12-08T01:43:10Z",
+      "lastSuccessAt": "2026-12-08T04:28:45Z",
+      "lastAttemptAt": "2026-12-08T04:28:45Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-08T01:43:10Z",
-      "lastAttemptAt": "2026-12-08T01:43:10Z",
+      "lastSuccessAt": "2026-12-08T04:28:45Z",
+      "lastAttemptAt": "2026-12-08T04:28:45Z",
       "outcome": "success",
       "summary": "60 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 60 rejected by keyword filter; 0 feed failures. Leads require review."
     }
@@ -3517,7 +3517,7 @@
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-08T01:43:10Z",
-    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. Federal CourtListener docket search inactive; add COURTLISTENER_TOKEN. State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-08T04:28:45Z",
+    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
