@@ -22,6 +22,27 @@
       "baseline": false
     },
     {
+      "id": "news-747c62b17eeb2f4e",
+      "tracker": "solicitations",
+      "title": "ROSEN, A SKILLED AND LEADING LAW FIRM, Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-08",
+      "firstSeen": "2026-12-09",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "ACCESS Newswire",
+      "summary": "ROSEN, A SKILLED AND LEADING LAW FIRM, Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY ACCESS Newswire Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSGswbnk4RkFfMEF2VEJWX3ZwelB0Z242TG9nSTVVR2EwNkNfSXZHMHBQaFRwTU43TENIN3lLbVh5SU9tTWd0aUlma0xWVWRDTHVBanRlXzRHRXZ4bjliSGNET2JkOXNMQ09kU2o3ZFd4ZEJfVmQyWUpyaUtqczNEZHZXdDNiZGFONDJSeTJjdjcwUHdnQk9ScENWS0dwZ0FQM0FSUmM5cEVDbVB3QXNhMWlNM3NfWW9JakNXR0pHYWtldElRejdKTXEzU25CTWNKLVFwVzU2dG5ZekVUUmhnN2pTTEY?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-87fd33239aab85e2",
       "tracker": "solicitations",
       "title": "China pode travar memórias NAND da Samsung e SK hynix ao bloquear patentes da YMTC",
@@ -3525,41 +3546,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-09T01:43:41Z",
-      "lastAttemptAt": "2026-12-09T01:43:41Z",
-      "outcome": "partial",
-      "summary": "41 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-09T04:54:19Z",
+      "lastAttemptAt": "2026-12-09T04:54:19Z",
+      "outcome": "success",
+      "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-09T01:43:41Z",
-      "lastAttemptAt": "2026-12-09T01:43:41Z",
+      "lastSuccessAt": "2026-12-09T04:54:19Z",
+      "lastAttemptAt": "2026-12-09T04:54:19Z",
       "outcome": "success",
       "summary": "16 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-09T01:43:41Z",
-      "lastAttemptAt": "2026-12-09T01:43:41Z",
+      "lastSuccessAt": "2026-12-09T04:54:19Z",
+      "lastAttemptAt": "2026-12-09T04:54:19Z",
       "outcome": "success",
       "summary": "32 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-09T01:43:41Z",
-      "lastAttemptAt": "2026-12-09T01:43:41Z",
+      "lastSuccessAt": "2026-12-09T04:54:19Z",
+      "lastAttemptAt": "2026-12-09T04:54:19Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-09T01:43:41Z",
-      "lastAttemptAt": "2026-12-09T01:43:41Z",
+      "lastSuccessAt": "2026-12-09T04:54:19Z",
+      "lastAttemptAt": "2026-12-09T04:54:19Z",
       "outcome": "success",
-      "summary": "53 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 51 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "53 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 52 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-09T01:43:41Z",
+    "lastAttemptAt": "2026-12-09T04:54:19Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
