@@ -16,7 +16,7 @@
       "sources": [
         {
           "label": "News/press-release source via Google News",
-          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQMEhjam93c2dBdElfWFNBc3VIZmphMFBRLXBsbkYxMW5vdWFlRE9zaHd5bzk5ODYxX3M1dEFuNXZobUxUTUlSZmNYLVI5OGhfOVZYOG03RkZZeTN2UHZjc1dMM1h3aWhvU2lWUk5lNmxNRTBzUjR2cmo2SEg5R3ZIZHFEdjE2XzVVa1JRN1NOa0dmTl90TDZ1XzVrYVFuTGFsSE83ZDRMZG8xVVpiUnJNOTB3Rk1ReGtpMHZYbEpGbXlsN0Z3NW1vM25IR0dFeDNWN3BRNzlVTnpnQmkyXzhPVHhxZFl6eXFIbDc0amVpU2JJcnZldHVVZTVNV0YyZDRtYkpacC1XMjFDRnBXQVViRDZ6VzRBR2tQd0JSeUR4Ul9lX1NKVWZRQ1NSY3BLQnFqbVFRU2V2akwxdHc0UTZQa2NCLWtyVFI3NVRpTFdnelNnSnRBUlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNVXlnc0w0TWxHVHp0b1NQVWhlQTdGcHRHVUNfWm5FWnN2TGFJLWdvWkFocm5KMzdEbUVtVkVyY1BUQUQyWXh0emJBRUtKRlFlNm81OUprX005bDBIbTROOGQ3UUZ1dGF3VHR6VUdialZiYjJuUnREZW53UlA5M3lZc3E5cWhvUDJHZDBpVDRvTHM1OHAxSU9RNVJsNnZPQlBETWxyclV1T3dDU2FmajNOZXg3a0oteTNSOGc1MWdyc0YzQWRyZVhOc0RBVk0taktYOW5OY2kzMXZsUXNJLVJkalVCb0taNTkxVDBMTWNQcDBsSmNpVExONnQ1eC1TdXI0V1VZbU5HNjZQZllBbm9SaVAwTmhUNHo2bEdYNVdvSWlRa1VxdUwxbFBfaHMxc1pwakdoUGhlZDkyVk11Mk84aVVkQ2VCR3AwU0QydzIwakM?oc=5"
         }
       ],
       "baseline": false
@@ -3568,40 +3568,40 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-10T05:06:42Z",
-      "lastAttemptAt": "2026-12-10T05:06:42Z",
-      "outcome": "success",
-      "summary": "80 matched records; 0 source failures. Leads require review."
+      "lastAttemptAt": "2026-12-10T17:54:42Z",
+      "outcome": "failed",
+      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-10T05:06:42Z",
-      "lastAttemptAt": "2026-12-10T05:06:42Z",
-      "outcome": "partial",
-      "summary": "21 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-10T17:54:42Z",
+      "lastAttemptAt": "2026-12-10T17:54:42Z",
+      "outcome": "success",
+      "summary": "21 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-10T05:06:42Z",
-      "lastAttemptAt": "2026-12-10T05:06:42Z",
+      "lastSuccessAt": "2026-12-10T17:54:42Z",
+      "lastAttemptAt": "2026-12-10T17:54:42Z",
       "outcome": "success",
-      "summary": "31 matched records; 0 source failures. Leads require review."
+      "summary": "32 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-10T05:06:42Z",
-      "lastAttemptAt": "2026-12-10T05:06:42Z",
+      "lastSuccessAt": "2026-12-10T17:54:42Z",
+      "lastAttemptAt": "2026-12-10T17:54:42Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-10T05:06:42Z",
-      "lastAttemptAt": "2026-12-10T05:06:42Z",
+      "lastSuccessAt": "2026-12-10T17:54:42Z",
+      "lastAttemptAt": "2026-12-10T17:54:42Z",
       "outcome": "success",
-      "summary": "53 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 53 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "38 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 38 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-10T05:06:42Z",
-    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-10T17:54:42Z",
+    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. Federal CourtListener docket search inactive; add COURTLISTENER_TOKEN. State trial-court filing portals are not automatically searched."
   }
 }
