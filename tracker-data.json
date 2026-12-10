@@ -720,6 +720,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV2J6SS0yeFBOYjdfdkVXUDN1UWhhSWgyN3VfWE1RWHRsNkxqZFFZSkF4OGpJRm5hUlQ3aTI4TUJjUUxQWEhKd3RNV3BISDJZdHBWT2hvVjUyLXU4Nk5kY241Uy1uVEtkRXVqR0ZFVmVYRndCdmZsNXMxWmNhX1VZS013LURNUHR2LTN1M3U4S0JhVVNqTkhCbllRdmg1dVZFRk5oOTZvY3BtWEd2OElDRno3b2pUUzVkZTNUWUVpUWJabDViSGFHSEo5V01rU0YxN3hUVmgwOUttN2N2eUQwTk1SMUlRZXlSYThzMUhLQkI0VHdqbV9zWjRpNS1kZWhrN1JEVWtvTnk?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdXo5bEh2cmc4T3pZMXZRc1Nfc0FZdDRpWGpranBkS3pXNVBwVUFZWnd3TkRFM19ERllRS01xMGxqdjVhVy12TFl6OUhKOTc0V1ZtaHpUd0tiVEhpc0hlX2hFaEwwNmJxZWNyNDRqZU5JSXVJcU1Lckk5emczRTRMNk9ldVV1UFZmbnUtTW5QeXhEYm1rZ2xNY3Frcl8wRDdvcjV6bllIZWMzdThmTXJ3QTNtMWZUT3kzYnNxT3lTalVfTHJ1RVpXblZGOXd3cjFaUnNDdFhfVEQteEJEV3ZYbk5Mc01HQWxoVDVXY3ZDOEpJZXgzUHhPRUVwb2RkZw?oc=5"
         }
       ],
       "baseline": true,
@@ -731,6 +735,7 @@
         "news-637a1ca62e89c3ad",
         "news-78e86e3fbcdb2cc1",
         "news-9a6111127075384e",
+        "news-b0eaaf80a4c7d4f9",
         "news-b4bb64d4f3192b44",
         "news-bb66d4d3ec995c7d",
         "news-ebdcee64a6ad18ff",
@@ -3568,40 +3573,40 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-10T05:06:42Z",
-      "lastAttemptAt": "2026-12-10T17:54:42Z",
+      "lastAttemptAt": "2026-12-10T22:37:45Z",
       "outcome": "failed",
       "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-10T17:54:42Z",
-      "lastAttemptAt": "2026-12-10T17:54:42Z",
+      "lastSuccessAt": "2026-12-10T22:37:45Z",
+      "lastAttemptAt": "2026-12-10T22:37:45Z",
       "outcome": "success",
-      "summary": "21 matched records; 0 source failures. Leads require review."
+      "summary": "18 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-10T17:54:42Z",
-      "lastAttemptAt": "2026-12-10T17:54:42Z",
+      "lastSuccessAt": "2026-12-10T22:37:45Z",
+      "lastAttemptAt": "2026-12-10T22:37:45Z",
       "outcome": "success",
       "summary": "32 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-10T17:54:42Z",
-      "lastAttemptAt": "2026-12-10T17:54:42Z",
+      "lastSuccessAt": "2026-12-10T22:37:45Z",
+      "lastAttemptAt": "2026-12-10T22:37:45Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-10T17:54:42Z",
-      "lastAttemptAt": "2026-12-10T17:54:42Z",
+      "lastSuccessAt": "2026-12-10T22:37:45Z",
+      "lastAttemptAt": "2026-12-10T22:37:45Z",
       "outcome": "success",
-      "summary": "38 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 38 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "43 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 43 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-10T17:54:42Z",
+    "lastAttemptAt": "2026-12-10T22:37:45Z",
     "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. Federal CourtListener docket search inactive; add COURTLISTENER_TOKEN. State trial-court filing portals are not automatically searched."
   }
 }
