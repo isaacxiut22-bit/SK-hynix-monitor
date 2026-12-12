@@ -656,6 +656,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMm5YY3NmV1hWdGVtQmFlcnI2MEJiazFXMTFxOHNNR3BEc2xlR0x4TVY4S25UYUxTeDZfZjVKQldzVFUyQloxREJsZmUzUlA5Yk5QSE5oSWNDZVBpbW4waEVLUlpaY29uT2ZPYVlSaDRCRzdnMGNqT1kwLXRnc1Z1YnpFQm5KUDV3Ujd6UFpkdkNpR0htbjFsV1l4NkdaZ05EbFRWd2FxMzVmOGYtWXFHZ0VjNFZTWTBQd01CTmhMWGdzMWRaUmlZOWswM3VQeGxfUWl3bTVRV0tmWkM4aXdrN25tMWJZbVllLTNZVDl5UHFzVzA4LWpVYi1VMF94ZFRFNTRZMFlKeEhJakhUOHNXX3RmYnoyYS1jVVZoajdKNUIydkVhZzVOQ0NEZ2xnWHRtaWgxWU12OVMtRk00?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPVXNQVjVkTzJCVGdTQUdvblhKOFhNQ01USzk2OWVTeHlZa2ptSldfMkZ2LWNOU3hqOFVDWVluVnE1WjJmNWxHRk00b0NZTFBiWE1FaUFWd2tmX01ZaGpCQ081cFJvLUJhaGZjc0V2Q0U2LTYzVWRUZm5tb19PMlE3Y0ZucTgxOGZkNVNtaFgzSVRUTEFaWmdVNXItdHJCa0xuTnZ1d3RhbXlad2plWXlQN0cwRHdFWTIzbXMyUm55M2VTNDhBRHdUNDQwQVZlWXMtdnZVOXFvWGk0bXdpT1A0akFOWjBkVDhjMUFMOHkxS0NlcVFtZWtKSV9KVTZTRzduWW1acS1ISXhaZGFBSzRSQmQ3Q3FNaG5XZHlFOUtJT0xqVmxiYzM1cUxua1dHazA3aUU5MnNKZw?oc=5"
         }
       ],
       "baseline": true,
@@ -664,6 +668,7 @@
         "news-22c55ecdca5ef39a",
         "news-463d44d479103c12",
         "news-6f519d797cbbc3b6",
+        "news-de86562558f67b80",
         "rosen-securities-2026-11",
         "webalert-d55908db76b556fe",
         "webalert-f0370332a46f393e",
@@ -672,6 +677,7 @@
       "relatedHeadlines": [
         "If You Have Suffered Losses in SK hynix Inc. (NASDAQ: SKHY), You Are Encouraged to ...",
         "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
+        "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY - Laurel Leader-Call",
         "SK hynix Inc. Investor News: If You Have Suffered Losses in SK hynix Inc. (NASDAQ: SKHY ...",
         "SKHY), You Are Encouraged to Contact the Rosen Law Firm About Your Rights"
       ]
@@ -3590,41 +3596,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-12T17:27:28Z",
-      "lastAttemptAt": "2026-12-12T17:27:28Z",
+      "lastSuccessAt": "2026-12-12T22:31:15Z",
+      "lastAttemptAt": "2026-12-12T22:31:15Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-12T17:27:28Z",
-      "lastAttemptAt": "2026-12-12T17:27:28Z",
+      "lastSuccessAt": "2026-12-12T22:31:15Z",
+      "lastAttemptAt": "2026-12-12T22:31:15Z",
       "outcome": "success",
       "summary": "16 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-12T17:27:28Z",
-      "lastAttemptAt": "2026-12-12T17:27:28Z",
-      "outcome": "success",
-      "summary": "30 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-12T22:31:15Z",
+      "lastAttemptAt": "2026-12-12T22:31:15Z",
+      "outcome": "partial",
+      "summary": "17 matched records; 2 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-12T17:27:28Z",
-      "lastAttemptAt": "2026-12-12T17:27:28Z",
+      "lastSuccessAt": "2026-12-12T22:31:15Z",
+      "lastAttemptAt": "2026-12-12T22:31:15Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-12T17:27:28Z",
-      "lastAttemptAt": "2026-12-12T17:27:28Z",
+      "lastSuccessAt": "2026-12-12T22:31:15Z",
+      "lastAttemptAt": "2026-12-12T22:31:15Z",
       "outcome": "success",
-      "summary": "39 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 39 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "47 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 47 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-12T17:27:28Z",
+    "lastAttemptAt": "2026-12-12T22:31:15Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
