@@ -644,6 +644,10 @@
         {
           "label": "Google Alerts web result",
           "url": "https://www.kinvestor.us/news/poly/sk-hynix-inc-investor-news-if-you-have-suffered-losses-in-sk-hynix-inc-nasdaq-sk/2c1fe520ade46cabc867b6ce406bcdca0f11d2483713fd248bd31144731bbeba"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWjBTc2NtU3FyV1pMdDgzVHU3TmVhekZXQy1xWERYUmxDcDNIX2h4NzI1eTd2d3Zxd0Rnem5GM1IzcTZ5R3I2T2RsU2dSRFQyNTRqbEw4bDJfNVZlelFkUjZWWW5TM2FwWVV3X0JCVmtJRGR2T3JZd2pLMDU1NFlRUGNKYjBpUnd3NzJOZGdfenpDSjFCUnRyNGhwT1BBTnNRWVZFa3E4YWV5R2dDMHQ4OTFuRnJRTFVkYUxyTzFva2VzWXJIam02QlJjSjZ1TVNZVUdZYWlOVkN3T3JWUHhqUDBNb181M2QxQUFqTEZFbVpSVDVETWVyQ2std1pfZw?oc=5"
         }
       ],
       "baseline": true,
@@ -651,6 +655,7 @@
       "mergedRecordIds": [
         "news-22c55ecdca5ef39a",
         "news-463d44d479103c12",
+        "news-6f519d797cbbc3b6",
         "rosen-securities-2026-11",
         "webalert-d55908db76b556fe",
         "webalert-f0370332a46f393e",
@@ -724,6 +729,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdXo5bEh2cmc4T3pZMXZRc1Nfc0FZdDRpWGpranBkS3pXNVBwVUFZWnd3TkRFM19ERllRS01xMGxqdjVhVy12TFl6OUhKOTc0V1ZtaHpUd0tiVEhpc0hlX2hFaEwwNmJxZWNyNDRqZU5JSXVJcU1Lckk5emczRTRMNk9ldVV1UFZmbnUtTW5QeXhEYm1rZ2xNY3Frcl8wRDdvcjV6bllIZWMzdThmTXJ3QTNtMWZUT3kzYnNxT3lTalVfTHJ1RVpXblZGOXd3cjFaUnNDdFhfVEQteEJEV3ZYbk5Mc01HQWxoVDVXY3ZDOEpJZXgzUHhPRUVwb2RkZw?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVRWbFFSdXV6SXBrdllEOW5pM1NjbU00dkMycGRWb2VNVzJSbTJGTERTbXFES1JaelU3T1RWbWplTVVKdi1fdlhraFpuRHNJdjNXc29RckN2Q0pnZmZya01lUTFvYzVoV2Z2YTRGUjBzVXZIVDNTSVFBT0l2VUJ2ZVZsajQtYTNOU29nWFoxMERKTmhNTHdhOFZOLWxoNEpLS3RWampfd1FWTjFBbXRhcjVmZTNoWXZHQjc5S25JYmpFMWNpd2JiYW1IckVnY0k?oc=5"
         }
       ],
       "baseline": true,
@@ -738,6 +747,7 @@
         "news-b0eaaf80a4c7d4f9",
         "news-b4bb64d4f3192b44",
         "news-bb66d4d3ec995c7d",
+        "news-dd1fa0ae7188ca7d",
         "news-ebdcee64a6ad18ff",
         "news-eeb128130ac1165d",
         "webalert-805ace89cdd05fc3"
@@ -3572,41 +3582,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-11T22:28:56Z",
-      "lastAttemptAt": "2026-12-11T22:28:56Z",
+      "lastSuccessAt": "2026-12-12T02:00:22Z",
+      "lastAttemptAt": "2026-12-12T02:00:22Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-11T22:28:56Z",
-      "lastAttemptAt": "2026-12-11T22:28:56Z",
+      "lastSuccessAt": "2026-12-12T02:00:22Z",
+      "lastAttemptAt": "2026-12-12T02:00:22Z",
       "outcome": "success",
       "summary": "19 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-11T22:28:56Z",
-      "lastAttemptAt": "2026-12-11T22:28:56Z",
+      "lastSuccessAt": "2026-12-12T02:00:22Z",
+      "lastAttemptAt": "2026-12-12T02:00:22Z",
       "outcome": "success",
       "summary": "31 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-11T22:28:56Z",
-      "lastAttemptAt": "2026-12-11T22:28:56Z",
-      "outcome": "partial",
-      "summary": "19/21 public listing pages retrieved across 16/18 firms; 2 SK hynix listing matches; 2 page failures. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-12T02:00:22Z",
+      "lastAttemptAt": "2026-12-12T02:00:22Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-11T22:28:56Z",
-      "lastAttemptAt": "2026-12-11T22:28:56Z",
+      "lastSuccessAt": "2026-12-12T02:00:22Z",
+      "lastAttemptAt": "2026-12-12T02:00:22Z",
       "outcome": "success",
-      "summary": "46 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 46 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "50 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 50 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-11T22:28:56Z",
+    "lastAttemptAt": "2026-12-12T02:00:22Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
