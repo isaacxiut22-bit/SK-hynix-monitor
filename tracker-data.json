@@ -652,6 +652,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObHU3cWJQTGtBakFhWXFVcl92dUZ0U1Zlel9nclJNVlBWREhPMlFsNURTTEpXN1dWUmxFdVhlRWZTaE50WE53QnBvYm1SUjAwZWJiMHZ4VXVHeGVVSnpsdFN3MnZMbExkcDRfamlzd2JsbnhaWFVhUnhseHFScVV6Q0RzSU12WHFrSUhaUl8wUF9Wb0psWExVS1F5cGpQSzgyQUU0SFJmdndWa1REOVBhVFpSLUdtcm1NSERQVy1iWE5adWMzcnRrSVVoQXBVaEFEcDE1bnZvM0pzbkNRZklMMmlBNXdoNXhQREhLaFJwSjdHNEMta1BoTzR3?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMm5YY3NmV1hWdGVtQmFlcnI2MEJiazFXMTFxOHNNR3BEc2xlR0x4TVY4S25UYUxTeDZfZjVKQldzVFUyQloxREJsZmUzUlA5Yk5QSE5oSWNDZVBpbW4waEVLUlpaY29uT2ZPYVlSaDRCRzdnMGNqT1kwLXRnc1Z1YnpFQm5KUDV3Ujd6UFpkdkNpR0htbjFsV1l4NkdaZ05EbFRWd2FxMzVmOGYtWXFHZ0VjNFZTWTBQd01CTmhMWGdzMWRaUmlZOWswM3VQeGxfUWl3bTVRV0tmWkM4aXdrN25tMWJZbVllLTNZVDl5UHFzVzA4LWpVYi1VMF94ZFRFNTRZMFlKeEhJakhUOHNXX3RmYnoyYS1jVVZoajdKNUIydkVhZzVOQ0NEZ2xnWHRtaWgxWU12OVMtRk00?oc=5"
         }
       ],
       "baseline": true,
@@ -3586,41 +3590,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-12T04:52:06Z",
-      "lastAttemptAt": "2026-12-12T04:52:06Z",
+      "lastSuccessAt": "2026-12-12T17:27:28Z",
+      "lastAttemptAt": "2026-12-12T17:27:28Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-12T04:52:06Z",
-      "lastAttemptAt": "2026-12-12T04:52:06Z",
+      "lastSuccessAt": "2026-12-12T17:27:28Z",
+      "lastAttemptAt": "2026-12-12T17:27:28Z",
       "outcome": "success",
-      "summary": "18 matched records; 0 source failures. Leads require review."
+      "summary": "16 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-12T04:52:06Z",
-      "lastAttemptAt": "2026-12-12T04:52:06Z",
+      "lastSuccessAt": "2026-12-12T17:27:28Z",
+      "lastAttemptAt": "2026-12-12T17:27:28Z",
       "outcome": "success",
       "summary": "30 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-12T04:52:06Z",
-      "lastAttemptAt": "2026-12-12T04:52:06Z",
+      "lastSuccessAt": "2026-12-12T17:27:28Z",
+      "lastAttemptAt": "2026-12-12T17:27:28Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-12T04:52:06Z",
-      "lastAttemptAt": "2026-12-12T04:52:06Z",
+      "lastSuccessAt": "2026-12-12T17:27:28Z",
+      "lastAttemptAt": "2026-12-12T17:27:28Z",
       "outcome": "success",
-      "summary": "49 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 49 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "39 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 39 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-12T04:52:06Z",
+    "lastAttemptAt": "2026-12-12T17:27:28Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
