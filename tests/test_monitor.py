@@ -291,5 +291,27 @@ class MonitorTests(unittest.TestCase):
             'firms_attempted': 2, 'firms_checked': 1,
         })
 
+class StandaloneTests(unittest.TestCase):
+    def test_lieff(self):
+        known = {'n': {'tracker':'solicitations','title':'Original','sources':[{'url':monitor.NAND}]}}
+        url = monitor.LIEFF + '/antitrust/memory/'
+        def fake(u, **kw):
+            if 'wp-json' in u:
+                return json.dumps([{'url':url,'title':'DRAM Antitrust Investigation'},
+                                   {'url':'https://other.com/', 'title':'Ignore'}]).encode()
+            self.assertIn(u, [monitor.NAND, url])
+            return b'<main>Investigation of SK Hynix memory</main>'
+        with patch.object(monitor, 'robots_allowed', return_value=True), patch.object(monitor, 'get', side_effect=fake):
+            found, errors, state, _ = monitor.lieff_pages(known, {})
+            self.assertFalse(errors)
+            self.assertEqual([r['sources'][0]['url'] for r in found], [url])
+            known['new'] = found[0]
+            self.assertFalse(monitor.lieff_pages(known, state)[0])
+        with patch.object(monitor, 'robots_allowed', side_effect=lambda u: u == monitor.NAND), patch.object(monitor, 'get', return_value=b'<main>Changed SK Hynix investigation</main>'):
+            found, errors, state, _ = monitor.lieff_pages(known, state)
+            self.assertTrue(errors)
+            self.assertEqual(state[monitor.NAND]['lastChanged'], monitor.STAMP)
+            self.assertFalse(found)
+
 if __name__ == '__main__':
     unittest.main()
