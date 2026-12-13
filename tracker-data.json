@@ -3660,40 +3660,47 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-13T05:20:41Z",
-      "lastAttemptAt": "2026-12-13T05:20:41Z",
-      "outcome": "success",
-      "summary": "80 matched records; 0 source failures. Leads require review."
+      "lastAttemptAt": "2026-12-13T06:05:42Z",
+      "outcome": "failed",
+      "summary": "All CourtListener searches failed: party:(hynix) page 1: HTTP Error 429: Too Many Requests; party:(\"Hynix Semiconductor\") page 1: HTTP Error 429: Too Many Requests; party:(solidigm) page 1: HTTP Error 429: Too Many Requests"
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-13T05:20:41Z",
-      "lastAttemptAt": "2026-12-13T05:20:41Z",
+      "lastSuccessAt": "2026-12-13T06:05:42Z",
+      "lastAttemptAt": "2026-12-13T06:05:42Z",
       "outcome": "success",
       "summary": "17 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-13T05:20:41Z",
-      "lastAttemptAt": "2026-12-13T05:20:41Z",
+      "lastSuccessAt": "2026-12-13T06:05:42Z",
+      "lastAttemptAt": "2026-12-13T06:05:42Z",
       "outcome": "success",
       "summary": "30 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-13T05:20:41Z",
-      "lastAttemptAt": "2026-12-13T05:20:41Z",
+      "lastSuccessAt": "2026-12-13T06:05:42Z",
+      "lastAttemptAt": "2026-12-13T06:05:42Z",
       "outcome": "success",
-      "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-13T05:20:41Z",
-      "lastAttemptAt": "2026-12-13T05:20:41Z",
+      "lastSuccessAt": "2026-12-13T06:05:42Z",
+      "lastAttemptAt": "2026-12-13T06:05:42Z",
       "outcome": "success",
-      "summary": "49 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 47 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "50 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 48 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-13T05:20:41Z",
-    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-13T06:05:42Z",
+    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. Federal CourtListener docket search inactive; add COURTLISTENER_TOKEN. State trial-court filing portals are not automatically searched."
+  },
+  "lieffPages": {
+    "https://www.lieffcabraser.com/antitrust/nand-memory/": {
+      "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
+      "lastChecked": "2026-12-13T06:05:42Z",
+      "lastChanged": null
+    }
   }
 }
