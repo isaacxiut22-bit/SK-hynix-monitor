@@ -3659,41 +3659,41 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-13T02:06:27Z",
-      "lastAttemptAt": "2026-12-13T02:06:27Z",
+      "lastSuccessAt": "2026-12-13T05:20:41Z",
+      "lastAttemptAt": "2026-12-13T05:20:41Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-13T02:06:27Z",
-      "lastAttemptAt": "2026-12-13T02:06:27Z",
+      "lastSuccessAt": "2026-12-13T05:20:41Z",
+      "lastAttemptAt": "2026-12-13T05:20:41Z",
       "outcome": "success",
       "summary": "17 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-13T02:06:27Z",
-      "lastAttemptAt": "2026-12-13T02:06:27Z",
+      "lastSuccessAt": "2026-12-13T05:20:41Z",
+      "lastAttemptAt": "2026-12-13T05:20:41Z",
       "outcome": "success",
       "summary": "30 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-13T02:06:27Z",
-      "lastAttemptAt": "2026-12-13T02:06:27Z",
+      "lastSuccessAt": "2026-12-13T05:20:41Z",
+      "lastAttemptAt": "2026-12-13T05:20:41Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 page failures. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-13T02:06:27Z",
-      "lastAttemptAt": "2026-12-13T02:06:27Z",
+      "lastSuccessAt": "2026-12-13T05:20:41Z",
+      "lastAttemptAt": "2026-12-13T05:20:41Z",
       "outcome": "success",
-      "summary": "46 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 44 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "49 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 47 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-13T02:06:27Z",
+    "lastAttemptAt": "2026-12-13T05:20:41Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms State trial-court filing portals are not automatically searched."
   }
 }
