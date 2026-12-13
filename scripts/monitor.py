@@ -652,6 +652,87 @@ def consolidate_solicitations(records):
     return unchanged
 
 
+
+LIEFF = 'https://www.lieffcabraser.com'
+NAND = LIEFF + '/antitrust/nand-memory/'
+
+
+def lieff_pages(existing, previous):
+    """Revisit known pages even when the site's search is unavailable."""
+    pages = {NAND: 'NAND Flash Memory Antitrust Investigation'}
+    known = {}
+    for record in existing.values():
+        if record.get('tracker') != 'solicitations':
+            continue
+        for source in record.get('sources', []):
+            url = source.get('url', '').split('?')[0].split('#')[0].rstrip('/') + '/'
+            if url.startswith(LIEFF + '/') and url != LIEFF + '/':
+                known[url] = record
+                pages[url] = record['title']
+
+    def fetch(url):
+        if not robots_allowed(url):
+            raise RuntimeError('robots.txt disallows automatic fetch')
+        return get(url, timeout=12).decode('utf-8', errors='replace')
+
+    errors, matches = [], []
+    state = dict(previous)
+    try:
+        # WordPress searches page bodies as well as titles. Verify each hit below.
+        hits = json.loads(fetch(LIEFF + '/wp-json/wp/v2/search?search=hynix&per_page=100'))
+        if not isinstance(hits, list):
+            raise ValueError('invalid site search')
+        for hit in hits:
+            url = hit['url'].split('?')[0].split('#')[0].rstrip('/') + '/'
+            if url.startswith(LIEFF + '/') and url != LIEFF + '/':
+                pages.setdefault(url, hit['title'])
+    except (OSError, RuntimeError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        errors.append('site search unavailable')
+        print('Lieff search:', exc, file=sys.stderr)
+
+    checked = 0
+    for url, label in list(pages.items())[:20]:
+        try:
+            raw = fetch(url)
+            raw = re.sub(r'(?is)<(script|style|nav|footer|form)\b[^>]*>.*?</\1>', ' ', raw)
+            section = re.search(r'(?is)<(?:article|main)\b[^>]*>(.*?)</(?:article|main)>', raw)
+            body = as_text(section.group(1) if section else raw)
+            company = re.search(r'\b(?:hynix|solidigm|skhy)\b', body, re.I)
+            if not company or not SOLICIT.search(body):
+                if url in known or url == NAND:
+                    raise ValueError('expected investigation text missing')
+                continue
+            checked += 1
+            digest = hashlib.sha256(body.encode()).hexdigest()
+            old = state.get(url, {})
+            state[url] = {'hash': digest, 'lastChecked': STAMP,
+                          'lastChanged': STAMP if old and old.get('hash') != digest else old.get('lastChanged')}
+            if url in known:
+                continue
+            excerpt = short(body[max(0, company.start()-140):], 430)
+            matches.append({
+                'id': stable_id('firm-', url), 'tracker': 'solicitations',
+                'title': short(label, 180), 'entity': 'SK hynix or affiliate (review required)',
+                'date': None, 'firstSeen': DATE, 'category': case_category(label + ' ' + excerpt),
+                'status': 'Unverified firm website lead', 'forum': 'Plaintiff-firm public website',
+                'firm': 'Lieff Cabraser', 'summary': excerpt,
+                'scope': 'Standalone page match. Verify solicitation and filing status.',
+                'sources': [{'label': 'Lieff Cabraser', 'url': url}], 'baseline': False,
+            })
+        except (OSError, RuntimeError, ValueError) as exc:
+            errors.append('NAND page unavailable' if url == NAND else 'page unavailable')
+            print('Lieff page:', url, exc, file=sys.stderr)
+    if len(pages) > 20:
+        errors.append('page limit reached')
+    report = f'Lieff Cabraser: {checked} standalone investigation page(s) matched.'
+    if state.get(NAND, {}).get('lastChecked') == STAMP:
+        report += ' NAND checked directly.'
+    changed = [v['lastChanged'] for v in state.values() if v.get('lastChanged')]
+    if changed:
+        report += ' Last page text change: ' + max(changed) + ' (review required).'
+    return matches, errors, state, report + ''.join(' ' + e + '.' for e in sorted(set(errors)))
+
+
 def main():
     payload = json.loads(DATA_FILE.read_text(encoding='utf-8'))
     existing = {r['id']: r for r in payload.get('records', [])}
@@ -678,6 +759,12 @@ def main():
             else:
                 matches, errors = fetched
                 feed_metrics = None
+            if kind == 'law_firms':
+                extra, issues, state, report = lieff_pages(existing, payload.get('lieffPages', {}))
+                payload['lieffPages'] = state
+                listing_count = len(matches)
+                matches.extend(extra)
+                errors.extend(issues)
             for found in matches:
                 if found['id'] in existing:
                     found['firstSeen'] = existing[found['id']].get('firstSeen', DATE)
@@ -698,8 +785,8 @@ def main():
                     f"{feed_metrics['pages_checked']}/{feed_metrics['pages_attempted']} public "
                     f"listing pages retrieved across {feed_metrics['firms_checked']}/"
                     f"{feed_metrics['firms_attempted']} firms; "
-                    f"{len(matches)} SK hynix listing matches; "
-                    f"{len(errors)} page failures. "
+                    f"{listing_count} SK hynix listing matches; "
+                    f"{len(errors)} source issues. {report} "
                     "This does not search the firms' entire websites."
                 )
             runs[kind] = {'lastSuccessAt': STAMP, 'lastAttemptAt': STAMP,
