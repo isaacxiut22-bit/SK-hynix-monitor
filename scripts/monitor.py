@@ -35,6 +35,7 @@ AGENT = 'SKHynixLitigationWatch/2.0 (noncommercial public monitoring; GitHub rep
 # Multiple modest queries outperform a single large OR expression, per CL guidance.
 COURT_QUERIES = ['party:(hynix)', 'party:("Hynix Semiconductor")', 'party:(solidigm)']
 MAX_COURTLISTENER_PAGES = 2  # per query; metadata only; existing IDs are deduplicated
+COURTLISTENER_DEFAULT_BACKOFF = dt.timedelta(minutes=5)
 
 # Google News is a discovery feed, not a court's official case docket.
 RSS_QUERIES = {
@@ -143,6 +144,36 @@ def stable_id(prefix, *pieces):
     return prefix + hashlib.sha256('|'.join(str(p).strip().lower() for p in pieces).encode()).hexdigest()[:16]
 
 
+def utc_timestamp(value):
+    """Parse a saved timestamp without assuming a timezone for malformed data."""
+    try:
+        parsed = dt.datetime.fromisoformat(value.replace('Z', '+00:00'))
+        return parsed.astimezone(dt.timezone.utc) if parsed.tzinfo else None
+    except (AttributeError, ValueError, OverflowError):
+        return None
+
+
+def courtlistener_retry_not_before(header, now):
+    # Retry-After permits either a delay in seconds or an HTTP date.
+    value = (header or '').strip()
+    try:
+        if re.fullmatch(r'[0-9]+', value):
+            return now + dt.timedelta(seconds=int(value))
+        parsed = email.utils.parsedate_to_datetime(value)
+        if parsed.tzinfo:
+            return max(parsed.astimezone(dt.timezone.utc), now)
+    except (ValueError, TypeError, OverflowError):
+        pass
+    return now + COURTLISTENER_DEFAULT_BACKOFF
+
+
+class CourtListenerRateLimited(RuntimeError):
+    def __init__(self, retry_at, matches):
+        super().__init__('CourtListener returned HTTP 429')
+        self.retry_at = retry_at
+        self.matches = matches
+
+
 def courtlistener(token):
     if not token:
         raise RuntimeError('COURTLISTENER_TOKEN not configured (federal docket search inactive)')
@@ -189,12 +220,55 @@ def courtlistener(token):
                 if parsed.scheme != 'https' or parsed.hostname not in ('www.courtlistener.com', 'courtlistener.com'):
                     raise ValueError('CourtListener pagination refused off-domain link')
                 url = next_url
+            except urllib.error.HTTPError as exc:
+                if exc.code == 429:
+                    retry_at = courtlistener_retry_not_before(
+                        exc.headers.get('Retry-After') if exc.headers else None,
+                        dt.datetime.now(dt.timezone.utc),
+                    )
+                    # Do not make additional page or alias requests on a throttled source.
+                    raise CourtListenerRateLimited(retry_at, list(out.values())) from exc
+                errors.append(short(f'{query} page {page + 1}: {exc}', 150))
+                break
             except (ValueError, RuntimeError, urllib.error.URLError, TimeoutError) as exc:
                 errors.append(short(f'{query} page {page + 1}: {exc}', 150))
                 break
     if not successes:
         raise RuntimeError('All CourtListener searches failed: ' + '; '.join(errors))
     return list(out.values()), errors
+
+
+def federal_docket_run(previous, token):
+    run = {'lastSuccessAt': previous.get('lastSuccessAt'),
+           'lastAttemptAt': previous.get('lastAttemptAt')}
+    if not token:
+        run.update(outcome='not_configured',
+                   summary='Federal docket search is not configured; add the COURTLISTENER_TOKEN repository secret.')
+        return [], run
+
+    retry_at = utc_timestamp(previous.get('retryNotBefore'))
+    if retry_at is not None and NOW < retry_at:
+        run.update(outcome='rate_limited',
+                   retryNotBefore=previous['retryNotBefore'],
+                   summary=f'CourtListener retry window is still in effect. Federal checks resume on the next run at or after {retry_at:%Y-%m-%d %H:%M:%S} UTC.')
+        return [], run
+
+    run['lastAttemptAt'] = STAMP
+    try:
+        matches, errors = courtlistener(token)
+        run.update(outcome='partial' if errors else 'success',
+                   summary=f'{len(matches)} matched records; {len(errors)} source failures. Leads require review.')
+        if not errors:
+            run['lastSuccessAt'] = STAMP
+        return matches, run
+    except CourtListenerRateLimited as exc:
+        run.update(outcome='rate_limited',
+                   retryNotBefore=exc.retry_at.isoformat().replace('+00:00', 'Z'),
+                   summary=f'CourtListener rate-limited this check (HTTP 429). Federal checks resume on the next run at or after {exc.retry_at:%Y-%m-%d %H:%M:%S} UTC.')
+        return exc.matches, run
+    except (ValueError, RuntimeError, urllib.error.URLError, TimeoutError) as exc:
+        run.update(outcome='failed', summary=short(exc, 260))
+        return [], run
 
 
 def rss_articles(xml_bytes):
@@ -733,12 +807,24 @@ def lieff_pages(existing, previous):
     return matches, errors, state, report + ''.join(' ' + e + '.' for e in sorted(set(errors)))
 
 
+def merge_records(existing, matches):
+    for found in matches:
+        if found['id'] in existing:
+            found['firstSeen'] = existing[found['id']].get('firstSeen', DATE)
+            if existing[found['id']].get('status') in ('Confirmed filing', 'Reviewed solicitation'):
+                found['status'] = existing[found['id']]['status']
+        existing[found['id']] = found
+
+
 def main():
     payload = json.loads(DATA_FILE.read_text(encoding='utf-8'))
     existing = {r['id']: r for r in payload.get('records', [])}
     runs = payload.setdefault('runs', {})
+    matches, runs['cases'] = federal_docket_run(
+        runs.get('cases', {}), os.environ.get('COURTLISTENER_TOKEN', '').strip())
+    merge_records(existing, matches)
+    print(f"cases: {runs['cases']['outcome']}: {runs['cases']['summary']}")
     tasks = [
-        ('cases', lambda: courtlistener(os.environ.get('COURTLISTENER_TOKEN', ''))),
         ('case_news', lambda: rss_feed('case_news')),
         ('solicitations', lambda: rss_feed('solicitations')),
         ('google_alerts', google_alerts_feed),
@@ -765,12 +851,7 @@ def main():
                 listing_count = len(matches)
                 matches.extend(extra)
                 errors.extend(issues)
-            for found in matches:
-                if found['id'] in existing:
-                    found['firstSeen'] = existing[found['id']].get('firstSeen', DATE)
-                    if existing[found['id']].get('status') in ('Confirmed filing', 'Reviewed solicitation'):
-                        found['status'] = existing[found['id']]['status']
-                existing[found['id']] = found
+            merge_records(existing, matches)
             summary = f'{len(matches)} matched records; {len(errors)} source failures. Leads require review.'
             if kind == 'google_alerts' and feed_metrics is not None:
                 summary = (
@@ -802,9 +883,14 @@ def main():
     consolidated = consolidate_solicitations(list(existing.values()))
     payload['records'] = sorted(consolidated, key=lambda r: (r.get('date') or '', r['id']), reverse=True)[:1500]
     active = [k for k in ('cases', 'case_news', 'solicitations', 'google_alerts', 'law_firms') if runs.get(k, {}).get('outcome') in ('success', 'partial')]
-    note = 'Free-source discovery active: ' + ', '.join(active) if active else 'All monitored sources failed; showing saved records.'
-    if 'cases' not in active:
-        note += '. Federal CourtListener docket search inactive; add COURTLISTENER_TOKEN.'
+    note = 'Free-source discovery active: ' + ', '.join(active) + '.' if active else 'No monitored source completed a check; showing saved records.'
+    case_outcome = runs['cases']['outcome']
+    if case_outcome == 'not_configured':
+        note += ' Federal docket search is not configured.'
+    elif case_outcome == 'rate_limited':
+        note += ' Federal docket checks are temporarily paused by CourtListener’s rate limit.'
+    elif case_outcome == 'failed':
+        note += ' The federal docket check failed; see source status below.'
     if runs.get('google_alerts', {}).get('outcome') == 'not_configured':
         note += ' Google Alerts Web feeds await configuration.'
     note += ' State trial-court filing portals are not automatically searched.'

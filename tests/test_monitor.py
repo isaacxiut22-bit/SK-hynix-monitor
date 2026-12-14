@@ -1,8 +1,13 @@
+import datetime as dt
+from email.utils import format_datetime
 import importlib.util
+import json
+import os
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
-import json
+from urllib.error import HTTPError
 
 PATH = Path(__file__).resolve().parents[1] / 'scripts' / 'monitor.py'
 spec = importlib.util.spec_from_file_location('monitor', PATH)
@@ -67,6 +72,100 @@ class MonitorTests(unittest.TestCase):
         with patch.object(monitor, 'get', return_value=b'{}'):
             with self.assertRaisesRegex(RuntimeError, 'All CourtListener searches failed'):
                 monitor.courtlistener('fake-token')
+
+    def test_retry_after_supports_delay_http_date_and_fallback(self):
+        now = dt.datetime(2026, 12, 14, 19, 0, tzinfo=dt.timezone.utc)
+        self.assertEqual(monitor.courtlistener_retry_not_before(' 90 ', now),
+                         now + dt.timedelta(seconds=90))
+        later = now + dt.timedelta(hours=6)
+        self.assertEqual(monitor.courtlistener_retry_not_before(format_datetime(later, usegmt=True), now), later)
+        for invalid in (None, '', 'unavailable', '-30'):
+            with self.subTest(invalid=invalid):
+                self.assertEqual(monitor.courtlistener_retry_not_before(invalid, now),
+                                 now + monitor.COURTLISTENER_DEFAULT_BACKOFF)
+
+    def test_courtlistener_stops_on_429_and_preserves_partial_matches(self):
+        obj = {'results': [{'docket_id': 2026, 'caseName': 'Example v. SK hynix'}],
+               'next': 'https://www.courtlistener.com/api/rest/v4/search/?cursor=example'}
+        throttled = HTTPError('https://www.courtlistener.com', 429, 'Too Many Requests',
+                              {'Retry-After': '90'}, None)
+        previous = {'lastSuccessAt': '2026-12-13T22:29:17Z'}
+        before = dt.datetime.now(dt.timezone.utc)
+        with patch.object(monitor, 'get', side_effect=[json.dumps(obj).encode(), throttled]) as getter:
+            matches, run = monitor.federal_docket_run(previous, 'fake-token')
+        self.assertEqual(getter.call_count, 2)
+        self.assertEqual([m['id'] for m in matches], ['cl-2026'])
+        self.assertEqual(run['outcome'], 'rate_limited')
+        self.assertEqual(run['lastSuccessAt'], previous['lastSuccessAt'])
+        self.assertGreaterEqual(monitor.utc_timestamp(run['retryNotBefore']), before + dt.timedelta(seconds=90))
+        self.assertNotIn('COURTLISTENER_TOKEN', run['summary'])
+
+    def test_following_run_waits_and_then_resumes_after_retry_window(self):
+        now = dt.datetime(2026, 12, 14, 19, 0, tzinfo=dt.timezone.utc)
+        previous = {'lastSuccessAt': '2026-12-14T12:00:00Z',
+                    'lastAttemptAt': '2026-12-14T18:00:00Z',
+                    'retryNotBefore': '2026-12-14T19:01:00Z'}
+        with patch.object(monitor, 'NOW', now), patch.object(monitor, 'get') as getter:
+            matches, run = monitor.federal_docket_run(previous, 'fake-token')
+        getter.assert_not_called()
+        self.assertEqual(matches, [])
+        self.assertEqual(run['outcome'], 'rate_limited')
+        for field in previous:
+            self.assertEqual(run[field], previous[field])
+        with patch.object(monitor, 'NOW', now + dt.timedelta(minutes=1)), \
+             patch.object(monitor, 'STAMP', '2026-12-14T19:01:00Z'), \
+             patch.object(monitor, 'get', return_value=b'{"results": []}') as getter:
+            _, recovered = monitor.federal_docket_run(run, 'fake-token')
+        self.assertEqual(getter.call_count, len(monitor.COURT_QUERIES))
+        self.assertEqual(recovered['outcome'], 'success')
+        self.assertEqual(recovered['lastSuccessAt'], '2026-12-14T19:01:00Z')
+        self.assertNotIn('retryNotBefore', recovered)
+
+    def test_missing_token_is_separate_from_other_source_failures(self):
+        with patch.object(monitor, 'get') as getter:
+            _, missing = monitor.federal_docket_run({}, '')
+        getter.assert_not_called()
+        self.assertEqual(missing['outcome'], 'not_configured')
+        self.assertIn('add the COURTLISTENER_TOKEN', missing['summary'])
+        forbidden = HTTPError('https://www.courtlistener.com', 403, 'Forbidden', {}, None)
+        with patch.object(monitor, 'get', side_effect=forbidden):
+            _, failed = monitor.federal_docket_run({}, 'fake-token')
+        self.assertEqual(failed['outcome'], 'failed')
+        self.assertNotIn('add the COURTLISTENER_TOKEN', failed['summary'])
+        self.assertNotIn('retryNotBefore', failed)
+
+    def test_main_persists_federal_cooldown_but_still_checks_other_sources(self):
+        throttled = HTTPError('https://www.courtlistener.com', 429, 'Too Many Requests',
+                              {'Retry-After': '600'}, None)
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'tracker-data.json'
+            saved = {'id': 'saved', 'date': '2026-12-12', 'tracker': 'cases'}
+            path.write_text(json.dumps({'records': [saved],
+                                        'runs': {'cases': {'lastSuccessAt': '2026-12-14T12:00:00Z'}}}))
+            with patch.object(monitor, 'DATA_FILE', path), \
+                 patch.dict(os.environ, {'COURTLISTENER_TOKEN': 'fake-token',
+                                         'GOOGLE_ALERTS_RSS_URLS': 'test-feed'}), \
+                 patch.object(monitor, 'get', side_effect=throttled) as getter, \
+                 patch.object(monitor, 'rss_feed', return_value=([], [])) as rss, \
+                 patch.object(monitor, 'google_alerts_feed', return_value=([], [], {
+                     'entries_examined': 0, 'feeds_checked': 1,
+                     'entries_filtered': 0, 'feed_failures': 0})), \
+                 patch.object(monitor, 'firm_websites', return_value=([], [], {
+                     'pages_checked': 1, 'pages_attempted': 1,
+                     'firms_checked': 1, 'firms_attempted': 1, 'pages_failed': 0})), \
+                 patch.object(monitor, 'lieff_pages', return_value=([], [], {}, '')):
+                self.assertEqual(monitor.main(), 0)
+                self.assertEqual(monitor.main(), 0)
+            payload = json.loads(path.read_text())
+        getter.assert_called_once()
+        self.assertEqual(rss.call_count, 4)
+        self.assertEqual(payload['records'], [saved])
+        self.assertEqual(payload['runs']['cases']['outcome'], 'rate_limited')
+        self.assertEqual(payload['runs']['cases']['lastSuccessAt'], '2026-12-14T12:00:00Z')
+        for other in ('case_news', 'solicitations', 'google_alerts', 'law_firms'):
+            self.assertEqual(payload['runs'][other]['outcome'], 'success')
+        self.assertIn('temporarily paused', payload['monitoring']['note'])
+        self.assertNotIn('add COURTLISTENER_TOKEN', payload['monitoring']['note'])
 
     def test_rss_group_matches_and_partial_status(self):
         feed = b'<rss><channel><item><title>SK hynix sued in a new lawsuit</title><link>https://example.com/a</link><description>SK hynix sued in California state court</description></item></channel></rss>'

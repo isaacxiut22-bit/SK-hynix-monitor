@@ -29,7 +29,7 @@ The monitor checks these **18 specific firms**, not the whole U.S. plaintiff bar
 
 **Solicitation deduplication:** Known plaintiff-firm campaigns are consolidated conservatively by identified firm, claim subject, and a 45-day announcement window. The source links, original publication titles, and earliest announcement date are preserved under one entry. A campaign remains an unverified lead unless independently reviewed. Unknown firms, distinct claim subjects and sufficiently separated campaigns stay separate. Deduplication runs on *every* refresh to prevent repeat RSS items from recreating duplicate entries.
 
-`runs.cases`, `runs.case_news`, `runs.solicitations`, `runs.google_alerts`, and `runs.law_firms` track independent source outcomes (success, partial, failed). Prior successful timestamps are retained if a later run fails. Empty results on a source **do not** prove no new cases/solicitations.
+`runs.cases`, `runs.case_news`, `runs.solicitations`, `runs.google_alerts`, and `runs.law_firms` track independent source outcomes. An HTTP 429 stops CourtListener requests for that run. The collector saves CourtListener’s `Retry-After` time (or a five-minute fallback) and skips only that source on runs before then. Existing docket leads and the last complete federal-check timestamp remain visible while public filing reports and solicitation checks continue. Empty results on a source **do not** prove no new cases/solicitations.
 
 
 ## Set up free Google Alerts Web monitoring
