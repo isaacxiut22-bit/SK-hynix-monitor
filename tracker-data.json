@@ -415,7 +415,7 @@
       "sources": [
         {
           "label": "News/press-release source via Google News",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNV2psaXRaQXBabUdjYkJCbnktQXphRlNpWFhzTDVoWWZ1RFVBNE9PQ1ZGTmo0MzJiSTc4dW84OVMxRnFNOU5NYjc1YThQcGNqNWREZFUyWjJuV3FwUUdwZ2QwZ0RNeVRLem5WZXpxS1ZMS1pleGlaU0RQVFNDZHR6WmE1ajhlenczdzk2RlV3R2tWNjJ2Yk0ydDdtUEhhVnJUMnZCVmYtZ2F6M09XdENJMmg1NFotSkR6c0hwTWxHYW95c0YxaGd3ekFVS3czU0ZNT0t0blFJd3U4UVBYS1Z3Nm9haTNzYVRnbkVoWDRKWXIzdHdCM2VFVGpTZTlHU1BMSGR6U2M2QzNUQnFyN3FZdVBXd3hNWGozVnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMVdNMWRXanJiLXBQSnpXTkxHdjUwMzFYQ3RYNGRoVmlYajNlMVdVQS05anhtVHY2Q2sxeFgxVU1UdGVKeGVrdDdmaE5EdmY3dU5mLVhSUTFlRHZqRkZQTXNhNzZ4enl3ODhKUnp1cXY4UzQtUndULXFOM2N6UmQ2cVhIQ2E5VFlNWk5RQWJvVl9WQy1Mbk1lMkRXczAyaHBycFF6RVoxb3lJczBWSmtrZUZTODhqV3plTnVwUGgyalJhZlJoeTZOMVVOYVpNVmlZOWhYMUhUTVdfQUpQcV9DVl8tdUZrUjJUWS1vYTU4MnNmOEVIcUVuMGl3VVNJeFJTYUFvbG9pNkU0VUxsaE9GZF9UeWN0Zw?oc=5"
         }
       ],
       "baseline": false
@@ -756,6 +756,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOR3FSdWZaTk5MaGpoWXloVFB2V2c4VDViMkFFWTYxd1pxUFZnWDA1bm00MnFzWHZ6NHdvaTZjVE55UmtQMmFFVDJaa0pSc055eXhuYmd0OFpGX3EwRXFWbG0tdllFc1o2c29ZektCUHJBTVdvSDJkRThTZWoyTzlEbU92c2N3RGV3RUtrV0MzdzRwVUJKeGZqYmlmaDhpM0gyeXdHeUZUVmVtdUk3ZUtDZkZSUFdGWmlYUTBOeGxBdFRXZ3FzQ0o5aFUyR3EzOUlWR0QyaUo2Y0ZIaFZCTktsYkZLTWptWmpUQWF3SmpOSThJd1ZTdU9YREVuUlRuOU12cmY3SEItUmRCWEhvR2NwYjVFcmIwZVFLSmRzeXJiMDdzUnNFUDE5NEk5VlVQWi01VmNwcnlxQ0hnR0FK?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc2JCSWhPRVZCYnBtYmxVek9IczR5R2dxbmtjNWRxLUpPVEFySjVXMDRVc19SdzdVRDljZ2JPcmZHQjJnWjlXYmVjSjZSdUlrdldpTnRlaXo2ektaZzRrbjFkVkNiODhrNmtGNTF1X0hJTWFTN01YQUEtWi16ZHZzQkNGSy1HQ29KZ1ItQzFWbVNWVDN1dV9HcnZTNG9URXl0UDBUUVdUaVl1clZpb1ZCU3FkajlWZnpTUkhVem4xeTBQbGY3VFFSTGxZcWVKZ0lPTEVuTTYwclVXTVBJb1MtUE9BMjNjQnBiby13YS1qWi13QTdpZ2w5T29n?oc=5"
         }
       ],
       "baseline": true,
@@ -767,6 +771,7 @@
         "news-6f519d797cbbc3b6",
         "news-b0c4d5ee68a83af7",
         "news-de86562558f67b80",
+        "news-e698146628c00674",
         "rosen-securities-2026-11",
         "webalert-d55908db76b556fe",
         "webalert-f0370332a46f393e",
@@ -3708,46 +3713,46 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-16T03:59:26Z",
-      "lastAttemptAt": "2026-12-16T16:59:35Z",
-      "outcome": "failed",
-      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
+      "lastAttemptAt": "2026-12-16T21:56:24Z",
+      "outcome": "partial",
+      "summary": "41 matched records; 1 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-16T16:59:35Z",
-      "lastAttemptAt": "2026-12-16T16:59:35Z",
+      "lastSuccessAt": "2026-12-16T21:56:24Z",
+      "lastAttemptAt": "2026-12-16T21:56:24Z",
       "outcome": "success",
-      "summary": "21 matched records; 0 source failures. Leads require review."
+      "summary": "22 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-16T16:59:35Z",
-      "lastAttemptAt": "2026-12-16T16:59:35Z",
+      "lastSuccessAt": "2026-12-16T21:56:24Z",
+      "lastAttemptAt": "2026-12-16T21:56:24Z",
       "outcome": "success",
-      "summary": "31 matched records; 0 source failures. Leads require review."
+      "summary": "30 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-16T16:59:35Z",
-      "lastAttemptAt": "2026-12-16T16:59:35Z",
+      "lastSuccessAt": "2026-12-16T21:56:24Z",
+      "lastAttemptAt": "2026-12-16T21:56:24Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 2 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-16T16:59:35Z",
-      "lastAttemptAt": "2026-12-16T16:59:35Z",
+      "lastSuccessAt": "2026-12-16T21:56:24Z",
+      "lastAttemptAt": "2026-12-16T21:56:24Z",
       "outcome": "success",
-      "summary": "52 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 52 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "50 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 50 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-16T16:59:35Z",
-    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. The federal docket check failed; see source status below. State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-16T21:56:24Z",
+    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-16T16:59:35Z",
+      "lastChecked": "2026-12-16T21:56:24Z",
       "lastChanged": null
     }
   }
