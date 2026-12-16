@@ -68,6 +68,44 @@ class MonitorTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, 'not configured'):
             monitor.courtlistener('')
 
+    def test_courtlistener_uses_case_id_when_source_link_is_unusable(self):
+        for bad_url in (None, '', '/', 'https://www.courtlistener.com/',
+                        '/docket/910/other-case/', 'https://bad.invalid/docket/905/test/',
+                        'http://www.courtlistener.com/docket/905/test/',
+                        'https://user@www.courtlistener.com/docket/905/test/', 'https://['):
+            with self.subTest(url=bad_url), patch.object(monitor, 'get', return_value=json.dumps(
+                    {'results': [{'docket_id': 905, 'absolute_url': bad_url}]}).encode()):
+                rows, errors = monitor.courtlistener('fake-token')
+                self.assertFalse(errors)
+                self.assertEqual(rows[0]['sources'][0]['url'],
+                                 'https://www.courtlistener.com/docket/905//')
+
+    def test_courtlistener_preserves_case_specific_urls(self):
+        expected = 'https://www.courtlistener.com/docket/905/example-v-hynix/'
+        for value in (expected, '/docket/905/example-v-hynix/'):
+            self.assertEqual(monitor.courtlistener_docket_url('905', value), expected)
+
+    def test_backfill_repairs_only_legacy_automated_homepage_links(self):
+        home = 'https://www.courtlistener.com/'
+        label = 'CourtListener federal docket'
+        filing = 'https://example.org/filing'
+        keep = 'https://www.courtlistener.com/docket/906/another-case/'
+        records = [
+            {'id': 'cl-905', 'tracker': 'cases', 'firstSeen': '2026-11-22',
+             'status': 'Confirmed filing', 'sources': [
+                {'label': label, 'url': home}, {'label': 'Court order', 'url': filing}]},
+            {'id': 'cl-906', 'tracker': 'cases', 'sources': [{'label': label, 'url': keep}]},
+            {'id': 'manual-905', 'tracker': 'cases', 'sources': [{'label': label, 'url': home}]},
+        ]
+        self.assertEqual(monitor.repair_courtlistener_homepage_links(records), 1)
+        self.assertEqual(monitor.repair_courtlistener_homepage_links(records), 0)
+        self.assertEqual(records[0]['firstSeen'], '2026-11-22')
+        self.assertEqual(records[0]['status'], 'Confirmed filing')
+        self.assertEqual([s['url'] for s in records[0]['sources']],
+                         ['https://www.courtlistener.com/docket/905//', filing])
+        self.assertEqual(records[1]['sources'][0]['url'], keep)
+        self.assertEqual(records[2]['sources'][0]['url'], home)
+
     def test_courtlistener_invalid_response_fails(self):
         with patch.object(monitor, 'get', return_value=b'{}'):
             with self.assertRaisesRegex(RuntimeError, 'All CourtListener searches failed'):

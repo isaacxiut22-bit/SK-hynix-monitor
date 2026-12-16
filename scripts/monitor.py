@@ -174,6 +174,40 @@ class CourtListenerRateLimited(RuntimeError):
         self.matches = matches
 
 
+def courtlistener_docket_url(docket_id, supplied_url=''):
+    base = 'https://www.courtlistener.com'
+    # CourtListener's docket route accepts an empty slug segment after the ID.
+    fallback = f'{base}/docket/{docket_id}//'
+    if not isinstance(supplied_url, str) or not supplied_url.strip():
+        return fallback
+    try:
+        url = urllib.parse.urljoin(base + '/', supplied_url.strip())
+        parsed = urllib.parse.urlsplit(url)
+        if (parsed.scheme == 'https'
+                and parsed.netloc in ('www.courtlistener.com', 'courtlistener.com')
+                and re.fullmatch(rf'/docket/{docket_id}/[-a-zA-Z0-9_]*/', parsed.path)):
+            return url
+    except ValueError:
+        pass
+    return fallback
+
+
+def repair_courtlistener_homepage_links(records):
+    """Backfill only known collector links; leave other evidence untouched."""
+    repaired = 0
+    for record in records:
+        match = re.fullmatch(r'cl-([1-9][0-9]*)', record.get('id', ''))
+        if not match or record.get('tracker') != 'cases':
+            continue
+        for source in record.get('sources', []):
+            if (source.get('label') == 'CourtListener federal docket'
+                    and source.get('url') in ('https://www.courtlistener.com/',
+                                              'https://www.courtlistener.com')):
+                source['url'] = courtlistener_docket_url(match[1])
+                repaired += 1
+    return repaired
+
+
 def courtlistener(token):
     if not token:
         raise RuntimeError('COURTLISTENER_TOKEN not configured (federal docket search inactive)')
@@ -190,18 +224,16 @@ def courtlistener(token):
                     raise ValueError('CourtListener response missing results')
                 successes += 1
                 for r in rows:
-                    docket_id = r.get('docket_id') or r.get('docketId') or r.get('id')
-                    if not docket_id:
+                    docket_id = str(r.get('docket_id') or r.get('docketId') or r.get('id') or '')
+                    if not re.fullmatch(r'[1-9][0-9]*', docket_id):
                         continue
                     caption = as_text(r.get('caseName') or r.get('case_name') or r.get('caseNameFull') or '')
                     docket_no = as_text(r.get('docketNumber') or r.get('docket_number') or '')
                     court = as_text(r.get('court') or r.get('court_id') or 'Federal court')
-                    case_url = r.get('absolute_url') or r.get('absoluteUrl') or ''
-                    case_url = urllib.parse.urljoin('https://www.courtlistener.com/', case_url)
-                    if urllib.parse.urlsplit(case_url).hostname not in ('www.courtlistener.com', 'courtlistener.com'):
-                        case_url = 'https://www.courtlistener.com/?type=d&q=' + urllib.parse.quote('docket_id:' + str(docket_id))
-                    out['cl-' + str(docket_id)] = {
-                        'id': 'cl-' + str(docket_id), 'tracker': 'cases',
+                    case_url = courtlistener_docket_url(
+                        docket_id, r.get('absolute_url') or r.get('absoluteUrl'))
+                    out['cl-' + docket_id] = {
+                        'id': 'cl-' + docket_id, 'tracker': 'cases',
                         'title': caption or f'Federal docket {docket_no or docket_id}',
                         'entity': 'SK hynix or subsidiary (party-query result; verify exact party and role)',
                         'date': parse_date(r.get('dateFiled') or r.get('date_filed')),
@@ -818,6 +850,7 @@ def merge_records(existing, matches):
 
 def main():
     payload = json.loads(DATA_FILE.read_text(encoding='utf-8'))
+    repair_courtlistener_homepage_links(payload.get('records', []))
     existing = {r['id']: r for r in payload.get('records', [])}
     runs = payload.setdefault('runs', {})
     matches, runs['cases'] = federal_docket_run(
