@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "webalert-9d726b139fd1f27e",
+      "tracker": "solicitations",
+      "title": "Kaplan Fox Alerts SK hynix Inc. (SKHY) Investors Who Suffered Losses to a Securities Class Action",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "... SK hynix Inc. (\" SK hynix \" or the \"Company\") (NASDAQ: SKHY) on behalf of investors that purchased or otherwise acquired SK hynix American ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://ayondo.com/en/nwfl/kaplan-fox-kilsheimer-llp/kaplan-fox-alerts-sk-hynix-inc-skhy-investors-who-suffered-losses-to-a-securities-class-action"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-aa66c2a4806b9cec",
       "tracker": "solicitations",
       "title": "Innodata Inc. (INOD) Stock News",
@@ -3823,47 +3844,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-18T16:54:56Z",
-      "lastAttemptAt": "2026-12-18T16:54:56Z",
+      "lastSuccessAt": "2026-12-18T21:52:19Z",
+      "lastAttemptAt": "2026-12-18T21:52:19Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-18T16:54:56Z",
-      "lastAttemptAt": "2026-12-18T16:54:56Z",
+      "lastSuccessAt": "2026-12-18T21:52:19Z",
+      "lastAttemptAt": "2026-12-18T21:52:19Z",
       "outcome": "success",
-      "summary": "21 matched records; 0 source failures. Leads require review."
+      "summary": "20 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-18T16:54:56Z",
-      "lastAttemptAt": "2026-12-18T16:54:56Z",
+      "lastSuccessAt": "2026-12-18T21:52:19Z",
+      "lastAttemptAt": "2026-12-18T21:52:19Z",
       "outcome": "success",
       "summary": "31 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-18T16:54:56Z",
-      "lastAttemptAt": "2026-12-18T16:54:56Z",
+      "lastSuccessAt": "2026-12-18T21:52:19Z",
+      "lastAttemptAt": "2026-12-18T21:52:19Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-18T16:54:56Z",
-      "lastAttemptAt": "2026-12-18T16:54:56Z",
+      "lastSuccessAt": "2026-12-18T21:52:19Z",
+      "lastAttemptAt": "2026-12-18T21:52:19Z",
       "outcome": "success",
-      "summary": "49 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 48 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "42 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 40 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-18T16:54:56Z",
+    "lastAttemptAt": "2026-12-18T21:52:19Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-18T16:54:56Z",
+      "lastChecked": "2026-12-18T21:52:19Z",
       "lastChanged": null
     }
   }
