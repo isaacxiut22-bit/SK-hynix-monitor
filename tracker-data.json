@@ -954,6 +954,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZGNlY3AxVU9OVG9aTG4tczVjX2JrN3otNTRMVVMwZDA2TC1LaGVwLUw3aHdpdlV6YXFrd251bWNPWnBiVUItOUNzS3lZckZmemRTRHZFbTR6TU9LalNBcEpleU5LNzJTaDFaN2NEemVIakMyZmNua3JFXzhOUE9VMWNRanlCSDU1cC1sLTY2eXNVREZsSnBTZG03cmNrMDI1M3ZDUXY3QjNfTGNqb2pIalFpVGlTajZFZEFwWHkzR3puREswUndtTjRZYkU4ZXp3T3dUSUhWcmFSVGZSVjFORE5jNGQ5eWFMdGxjbG80VG9PbGtQMEE?oc=5"
+        },
+        {
+          "label": "Google Alerts web result",
+          "url": "https://smb.americanpress.com/article/NASDAQ-SKHY-Investigation-SK-hynix-Inc-Investors-are-Encouraged-to-Contact-Kessler-Topaz-Meltzer-andamp-Check-LLP/6b25d46595886b8aded64170"
         }
       ],
       "baseline": true,
@@ -974,6 +978,7 @@
         "news-dd1fa0ae7188ca7d",
         "news-ebdcee64a6ad18ff",
         "news-eeb128130ac1165d",
+        "webalert-48da58cbc6f06341",
         "webalert-805ace89cdd05fc3"
       ],
       "relatedHeadlines": [
@@ -986,6 +991,7 @@
         "SK hynix Inc. NASDAQ SKHY Learn More",
         "SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz ...",
         "SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
+        "SKHY Investigation: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz ...",
         "SKHY Investigation: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP"
       ]
     },
@@ -3849,47 +3855,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-19T03:57:57Z",
-      "lastAttemptAt": "2026-12-19T03:57:57Z",
+      "lastSuccessAt": "2026-12-19T16:54:08Z",
+      "lastAttemptAt": "2026-12-19T16:54:08Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-19T03:57:57Z",
-      "lastAttemptAt": "2026-12-19T03:57:57Z",
+      "lastSuccessAt": "2026-12-19T16:54:08Z",
+      "lastAttemptAt": "2026-12-19T16:54:08Z",
       "outcome": "success",
       "summary": "21 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-19T03:57:57Z",
-      "lastAttemptAt": "2026-12-19T03:57:57Z",
+      "lastSuccessAt": "2026-12-19T16:54:08Z",
+      "lastAttemptAt": "2026-12-19T16:54:08Z",
       "outcome": "success",
-      "summary": "31 matched records; 0 source failures. Leads require review."
+      "summary": "32 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-19T03:57:57Z",
-      "lastAttemptAt": "2026-12-19T03:57:57Z",
+      "lastSuccessAt": "2026-12-19T16:54:08Z",
+      "lastAttemptAt": "2026-12-19T16:54:08Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-19T03:57:57Z",
-      "lastAttemptAt": "2026-12-19T03:57:57Z",
+      "lastSuccessAt": "2026-12-19T16:54:08Z",
+      "lastAttemptAt": "2026-12-19T16:54:08Z",
       "outcome": "success",
-      "summary": "43 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 41 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "48 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 46 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-19T03:57:57Z",
+    "lastAttemptAt": "2026-12-19T16:54:08Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-19T03:57:57Z",
+      "lastChecked": "2026-12-19T16:54:08Z",
       "lastChanged": null
     }
   }
