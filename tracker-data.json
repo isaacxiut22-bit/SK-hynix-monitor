@@ -950,6 +950,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZW9ScjJrMV9nZGRMbjA2QW5hN2N2X0xKUmJpTnlsbV9NMG5Nc1o2RzFmUUQ4NHliOEVDWklybjlkTktDcFozOVBURjlKS0VsNG1qQWVWdU5PWlZjc3Y1TTlUZEgxM3FWMXVaQk02X2RiUzNyeVk4Y3hmd1RDZElYYkNVWnA4bGRySEh6RlJCRlk2Vm53c3B3Z1h6VXNxMmM5bl9CVUMzVkZ4eWNLOWM3cG83U1p4YnU3ZWxoLXlpbWVZVUtzLWRveEVQTVRCekVUTkl3NQ?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZGNlY3AxVU9OVG9aTG4tczVjX2JrN3otNTRMVVMwZDA2TC1LaGVwLUw3aHdpdlV6YXFrd251bWNPWnBiVUItOUNzS3lZckZmemRTRHZFbTR6TU9LalNBcEpleU5LNzJTaDFaN2NEemVIakMyZmNua3JFXzhOUE9VMWNRanlCSDU1cC1sLTY2eXNVREZsSnBTZG03cmNrMDI1M3ZDUXY3QjNfTGNqb2pIalFpVGlTajZFZEFwWHkzR3puREswUndtTjRZYkU4ZXp3T3dUSUhWcmFSVGZSVjFORE5jNGQ5eWFMdGxjbG80VG9PbGtQMEE?oc=5"
         }
       ],
       "baseline": true,
@@ -963,6 +967,7 @@
         "news-78e86e3fbcdb2cc1",
         "news-9a6111127075384e",
         "news-a07c9f3e32781397",
+        "news-aa93ac0c6afea939",
         "news-b0eaaf80a4c7d4f9",
         "news-b4bb64d4f3192b44",
         "news-bb66d4d3ec995c7d",
@@ -3844,47 +3849,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-18T21:52:19Z",
-      "lastAttemptAt": "2026-12-18T21:52:19Z",
+      "lastSuccessAt": "2026-12-19T01:21:58Z",
+      "lastAttemptAt": "2026-12-19T01:21:58Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-18T21:52:19Z",
-      "lastAttemptAt": "2026-12-18T21:52:19Z",
+      "lastSuccessAt": "2026-12-19T01:21:58Z",
+      "lastAttemptAt": "2026-12-19T01:21:58Z",
       "outcome": "success",
       "summary": "20 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-18T21:52:19Z",
-      "lastAttemptAt": "2026-12-18T21:52:19Z",
+      "lastSuccessAt": "2026-12-19T01:21:58Z",
+      "lastAttemptAt": "2026-12-19T01:21:58Z",
       "outcome": "success",
       "summary": "31 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-18T21:52:19Z",
-      "lastAttemptAt": "2026-12-18T21:52:19Z",
-      "outcome": "success",
-      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-19T01:21:58Z",
+      "lastAttemptAt": "2026-12-19T01:21:58Z",
+      "outcome": "partial",
+      "summary": "19/21 public listing pages retrieved across 16/18 firms; 3 SK hynix listing matches; 2 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-18T21:52:19Z",
-      "lastAttemptAt": "2026-12-18T21:52:19Z",
+      "lastSuccessAt": "2026-12-19T01:21:58Z",
+      "lastAttemptAt": "2026-12-19T01:21:58Z",
       "outcome": "success",
-      "summary": "42 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 40 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "43 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 41 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-18T21:52:19Z",
+    "lastAttemptAt": "2026-12-19T01:21:58Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-18T21:52:19Z",
+      "lastChecked": "2026-12-19T01:21:58Z",
       "lastChanged": null
     }
   }
