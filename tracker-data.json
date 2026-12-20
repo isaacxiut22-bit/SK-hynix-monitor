@@ -890,6 +890,10 @@
         {
           "label": "Plaintiff-firm website",
           "url": "https://rosenlegal.com/cases/sk-hynix-inc"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNX2tBcFQ1M2wxRGJSQ05nNXVUYjVJTzVYcERBNzhJdm1kdk1nblN5WHlRNXhzNG1ZZFZReUR5R2tZeC1TM2FaUHYxNEZRQW1kajNWaG5sRzZEWUNSeC1MU0RXaE5CTFJCeXdMdDJKS0d0RlFJM3huelNBRV8zd3lzWG9nZy1FQlBPUGEtUzRRdE5SLWRqMi1Sek1sMDVzajg4VU51d0I0QU9yWFJCMjRsTXRncm4tQm90cy03VXoxa1lzU2hlZzY2Qi1wb29uUUh0Mk1JOGM5TUxueFdxdHB1TVYwamZJZkhoYTAzQnNCSkl1ZVhLOHNhOXZ1b1NjYXVVaEx6UllBTmtJTEdsLXNVXzVCVnJmaWhlanZjUExjekhuXzJCdHdOWmtYQ0Y0QQ?oc=5"
         }
       ],
       "baseline": true,
@@ -3897,47 +3901,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-20T05:16:45Z",
-      "lastAttemptAt": "2026-12-20T05:16:45Z",
+      "lastSuccessAt": "2026-12-20T20:09:21Z",
+      "lastAttemptAt": "2026-12-20T20:09:21Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-20T05:16:45Z",
-      "lastAttemptAt": "2026-12-20T05:16:45Z",
+      "lastSuccessAt": "2026-12-20T20:09:21Z",
+      "lastAttemptAt": "2026-12-20T20:09:21Z",
       "outcome": "success",
       "summary": "21 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-20T05:16:45Z",
-      "lastAttemptAt": "2026-12-20T05:16:45Z",
+      "lastSuccessAt": "2026-12-20T20:09:21Z",
+      "lastAttemptAt": "2026-12-20T20:09:21Z",
       "outcome": "success",
-      "summary": "30 matched records; 0 source failures. Leads require review."
+      "summary": "29 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-20T05:16:45Z",
-      "lastAttemptAt": "2026-12-20T05:16:45Z",
+      "lastSuccessAt": "2026-12-20T20:09:21Z",
+      "lastAttemptAt": "2026-12-20T20:09:21Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-20T05:16:45Z",
-      "lastAttemptAt": "2026-12-20T05:16:45Z",
+      "lastSuccessAt": "2026-12-20T20:09:21Z",
+      "lastAttemptAt": "2026-12-20T20:09:21Z",
       "outcome": "success",
-      "summary": "42 Google Alerts entries examined across 7 feed(s); 3 unique solicitation candidates accepted; 39 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "33 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 33 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-20T05:16:45Z",
+    "lastAttemptAt": "2026-12-20T20:09:21Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-20T05:16:45Z",
+      "lastChecked": "2026-12-20T20:09:21Z",
       "lastChanged": null
     }
   }
