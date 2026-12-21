@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "webalert-8316c191a6824538",
+      "tracker": "solicitations",
+      "title": "SKHY - Call",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-20",
+      "firstSeen": "2026-12-21",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "News. ROSEN, A HIGHLY RECOGNIZED LAW FIRM, Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY. New York ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://tools.optionsai.com/companies/SKHY/news/bullish-trades/LONG_CALL"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-b44a7eae60ed111d",
       "tracker": "solicitations",
       "title": "Robbins LLP Court Cases: Monetary Recovery Examples & More",
@@ -3901,47 +3922,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-21T00:29:24Z",
-      "lastAttemptAt": "2026-12-21T00:29:24Z",
+      "lastSuccessAt": "2026-12-21T10:51:53Z",
+      "lastAttemptAt": "2026-12-21T10:51:53Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-21T00:29:24Z",
-      "lastAttemptAt": "2026-12-21T00:29:24Z",
-      "outcome": "success",
-      "summary": "22 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-21T10:51:53Z",
+      "lastAttemptAt": "2026-12-21T10:51:53Z",
+      "outcome": "partial",
+      "summary": "22 matched records; 1 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-21T00:29:24Z",
-      "lastAttemptAt": "2026-12-21T00:29:24Z",
-      "outcome": "success",
-      "summary": "29 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-21T10:51:53Z",
+      "lastAttemptAt": "2026-12-21T10:51:53Z",
+      "outcome": "partial",
+      "summary": "28 matched records; 1 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-21T00:29:24Z",
-      "lastAttemptAt": "2026-12-21T00:29:24Z",
+      "lastSuccessAt": "2026-12-21T10:51:53Z",
+      "lastAttemptAt": "2026-12-21T10:51:53Z",
       "outcome": "partial",
-      "summary": "18/21 public listing pages retrieved across 15/18 firms; 2 SK hynix listing matches; 3 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
+      "summary": "19/21 public listing pages retrieved across 16/18 firms; 3 SK hynix listing matches; 2 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-21T00:29:24Z",
-      "lastAttemptAt": "2026-12-21T00:29:24Z",
+      "lastSuccessAt": "2026-12-21T10:51:53Z",
+      "lastAttemptAt": "2026-12-21T10:51:53Z",
       "outcome": "success",
-      "summary": "33 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 33 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "34 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 33 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-21T00:29:24Z",
+    "lastAttemptAt": "2026-12-21T10:51:53Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-21T00:29:24Z",
+      "lastChecked": "2026-12-21T10:51:53Z",
       "lastChanged": null
     }
   }
