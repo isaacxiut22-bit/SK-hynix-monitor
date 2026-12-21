@@ -505,6 +505,27 @@
       "baseline": false
     },
     {
+      "id": "news-efdfe013a1ed860f",
+      "tracker": "solicitations",
+      "title": "Class action lawsuit launched for SK hynix inve...",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-11-26",
+      "firstSeen": "2026-12-21",
+      "category": "Other Litigation",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "Pluang",
+      "summary": "Class action lawsuit launched for SK hynix inve... Pluang Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQREI2R3o5Rm14OXNsVXk2aUxPZEdldXZZQjk4WVlOcDgxWWdjN2M4bXRlMS00N2JQTWVMV3R5TkkzZ3NkclU0Yll2MWxTTE5xQ1U5OUwxUmo5c3R1azgtYmx0SFRSTjBnOXRDX1BaQXhOdElWNVM3aE9EODEwZXBmYzJtbkZVX0RNMUR2REtiN18?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "news-7b4552ccb7ef9bf9",
       "tracker": "solicitations",
       "title": "Investor Alert: Robbins LLP Informs Investors of the SK Hynix Inc. Class Action Lawsuit",
@@ -915,6 +936,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNX2tBcFQ1M2wxRGJSQ05nNXVUYjVJTzVYcERBNzhJdm1kdk1nblN5WHlRNXhzNG1ZZFZReUR5R2tZeC1TM2FaUHYxNEZRQW1kajNWaG5sRzZEWUNSeC1MU0RXaE5CTFJCeXdMdDJKS0d0RlFJM3huelNBRV8zd3lzWG9nZy1FQlBPUGEtUzRRdE5SLWRqMi1Sek1sMDVzajg4VU51d0I0QU9yWFJCMjRsTXRncm4tQm90cy03VXoxa1lzU2hlZzY2Qi1wb29uUUh0Mk1JOGM5TUxueFdxdHB1TVYwamZJZkhoYTAzQnNCSkl1ZVhLOHNhOXZ1b1NjYXVVaEx6UllBTmtJTEdsLXNVXzVCVnJmaWhlanZjUExjekhuXzJCdHdOWmtYQ0Y0QQ?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQkV6QW8yZnNIRlQ4T244MVJ2U3RndEZtYkU5bkFyTzluSTJGOHN4RVg2Yl9qNUxDQ19lVU9KUmNSZUFBanM0bDZWUVEtZ3VZengwQ3FiTDRZZFFoS0NHZTBDRmFiY2dSb18xVEdYTThWNVRLaldIYkhhWDJNRzYySzFtOVhHOUZXVUZRMF9PSWJ3V3p2LXlBclplSWE0VE9Ec05uRVZIWTRzZ1N4bmN1MXM5R2FMYVJCakZaUXRfM3RUUjV4eVdiTWt5OFcwNkdCVlVEVHRyNVBMSTlkSF9fZ3lCa2RZOHpxemVJTzNwcGdVdnFGRGVxcU9B?oc=5"
         }
       ],
       "baseline": true,
@@ -925,6 +950,7 @@
         "news-463d44d479103c12",
         "news-63bb5d011b8ceb9d",
         "news-6f519d797cbbc3b6",
+        "news-afe901278ee6fe81",
         "news-b0c4d5ee68a83af7",
         "news-de86562558f67b80",
         "news-e698146628c00674",
@@ -3923,46 +3949,46 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-21T10:51:53Z",
-      "lastAttemptAt": "2026-12-21T10:51:53Z",
-      "outcome": "success",
-      "summary": "80 matched records; 0 source failures. Leads require review."
+      "lastAttemptAt": "2026-12-21T23:05:48Z",
+      "outcome": "partial",
+      "summary": "80 matched records; 1 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-21T10:51:53Z",
-      "lastAttemptAt": "2026-12-21T10:51:53Z",
-      "outcome": "partial",
-      "summary": "22 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-21T23:05:48Z",
+      "lastAttemptAt": "2026-12-21T23:05:48Z",
+      "outcome": "success",
+      "summary": "24 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-21T10:51:53Z",
-      "lastAttemptAt": "2026-12-21T10:51:53Z",
-      "outcome": "partial",
-      "summary": "28 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-21T23:05:48Z",
+      "lastAttemptAt": "2026-12-21T23:05:48Z",
+      "outcome": "success",
+      "summary": "29 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-21T10:51:53Z",
-      "lastAttemptAt": "2026-12-21T10:51:53Z",
-      "outcome": "partial",
-      "summary": "19/21 public listing pages retrieved across 16/18 firms; 3 SK hynix listing matches; 2 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-21T23:05:48Z",
+      "lastAttemptAt": "2026-12-21T23:05:48Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-21T10:51:53Z",
-      "lastAttemptAt": "2026-12-21T10:51:53Z",
+      "lastSuccessAt": "2026-12-21T23:05:48Z",
+      "lastAttemptAt": "2026-12-21T23:05:48Z",
       "outcome": "success",
-      "summary": "34 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 33 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "40 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 39 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-21T10:51:53Z",
+    "lastAttemptAt": "2026-12-21T23:05:48Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-21T10:51:53Z",
+      "lastChecked": "2026-12-21T23:05:48Z",
       "lastChanged": null
     }
   }
