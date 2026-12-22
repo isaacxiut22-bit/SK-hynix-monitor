@@ -778,6 +778,27 @@
       "baseline": false
     },
     {
+      "id": "filingnews-f5c2ecb875ef2144",
+      "tracker": "cases",
+      "title": "West Lafayette reaches settlement with residents who sued over SK Hynix project - Indianapolis Business Journal",
+      "entity": "SK hynix or subsidiary (media reference; verify role)",
+      "date": "2026-11-19",
+      "firstSeen": "2026-12-22",
+      "category": "Other Litigation",
+      "status": "Unverified filing report",
+      "forum": "Court and filing jurisdiction unverified",
+      "firm": "Indianapolis Business Journal",
+      "summary": "West Lafayette reaches settlement with residents who sued over SK Hynix project Indianapolis Business Journal This is a media-source lead; verify court, docket number, party role and original filing.",
+      "scope": "May concern federal or state court; NOT identified from a court docket.",
+      "sources": [
+        {
+          "label": "Media filing report via Google News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnE4NEFOVUhVUnU3N0N0V1ZTUW9ydXJ5MTNxNWVBRGNhWHdJbzE1anBMdFNBZkx4M0h2cmZrRzdCdG5keThDblRGSktxVTZ6UEhFUnB4RDlvNzdEb2xIMWJwQmRNWmxoR0R6SW9hY0RncFJtOU1PREtqUnVhN0UzMnpHTGpid3JPb3BYcFQzakp2VEQzaUZSQnIyN1RMTXBHTDRCaFRzaHlreVMz?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "filingnews-08ae2894257f4e51",
       "tracker": "cases",
       "title": "West Lafayette reaches settlement with residents who sued over SK Hynix project - The Indiana Lawyer",
@@ -940,6 +961,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQkV6QW8yZnNIRlQ4T244MVJ2U3RndEZtYkU5bkFyTzluSTJGOHN4RVg2Yl9qNUxDQ19lVU9KUmNSZUFBanM0bDZWUVEtZ3VZengwQ3FiTDRZZFFoS0NHZTBDRmFiY2dSb18xVEdYTThWNVRLaldIYkhhWDJNRzYySzFtOVhHOUZXVUZRMF9PSWJ3V3p2LXlBclplSWE0VE9Ec05uRVZIWTRzZ1N4bmN1MXM5R2FMYVJCakZaUXRfM3RUUjV4eVdiTWt5OFcwNkdCVlVEVHRyNVBMSTlkSF9fZ3lCa2RZOHpxemVJTzNwcGdVdnFGRGVxcU9B?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMl8xRjRYZHlEbG1DOXVwa2ZENnFXTUswXy1rbHgwR1F0dTU1NzhXZ2Z0SVRCc0VRZWxUb015NVZSa2xDbE9GLUszdDNUbmpERFJLUmRmb2FKMnR0ekc1NUxuMzNDWlVqTURjREp5aVdyLVExRUJxWVlfamRTZW9xem9PS1VtZkdZRElLUHBGb2VURnBCcmhPVWowcWxXeGg1VC1iUUpNWmM1cDNHNGFLRWhBQm5uckplMUlCYmU0Tmt6Ukt5MVB4T3Ytd3B1TXZRbFNtWWVlQlB4UV92OUhBaVNCX3RlS1dZa3U5T2RXWk5tU1ZLUlBaaF9KbUR2dw?oc=5"
         }
       ],
       "baseline": true,
@@ -3948,47 +3973,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-21T10:51:53Z",
-      "lastAttemptAt": "2026-12-21T23:05:48Z",
-      "outcome": "partial",
-      "summary": "80 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-22T06:50:33Z",
+      "lastAttemptAt": "2026-12-22T06:50:33Z",
+      "outcome": "success",
+      "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-21T23:05:48Z",
-      "lastAttemptAt": "2026-12-21T23:05:48Z",
+      "lastSuccessAt": "2026-12-22T06:50:33Z",
+      "lastAttemptAt": "2026-12-22T06:50:33Z",
       "outcome": "success",
-      "summary": "24 matched records; 0 source failures. Leads require review."
+      "summary": "23 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-21T23:05:48Z",
-      "lastAttemptAt": "2026-12-21T23:05:48Z",
+      "lastSuccessAt": "2026-12-22T06:50:33Z",
+      "lastAttemptAt": "2026-12-22T06:50:33Z",
       "outcome": "success",
-      "summary": "29 matched records; 0 source failures. Leads require review."
+      "summary": "28 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-21T23:05:48Z",
-      "lastAttemptAt": "2026-12-21T23:05:48Z",
-      "outcome": "success",
-      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-22T06:50:33Z",
+      "lastAttemptAt": "2026-12-22T06:50:33Z",
+      "outcome": "partial",
+      "summary": "18/21 public listing pages retrieved across 15/18 firms; 2 SK hynix listing matches; 3 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-21T23:05:48Z",
-      "lastAttemptAt": "2026-12-21T23:05:48Z",
+      "lastSuccessAt": "2026-12-22T06:50:33Z",
+      "lastAttemptAt": "2026-12-22T06:50:33Z",
       "outcome": "success",
-      "summary": "40 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 39 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "38 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 38 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-21T23:05:48Z",
+    "lastAttemptAt": "2026-12-22T06:50:33Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-21T23:05:48Z",
+      "lastChecked": "2026-12-22T06:50:33Z",
       "lastChanged": null
     }
   }
