@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "news-a363260b6e96eeaf",
+      "tracker": "solicitations",
+      "title": "Rosen Law is investigating SK hynix over allege...",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "category": "Other Litigation",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "Pluang",
+      "summary": "Rosen Law is investigating SK hynix over allege... Pluang Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaEE3VlhkbUhSUmdBYU4xRmwtN0ZxOFpHbHdnMXZsLWpxaGFoWDBCdGxRZmx0QzI4VzI1ZXVYTUItNkh0aG9yRUpPT3JtVVZicDJvTTlzMmo4ODdHOEdvekszVG5pbmptRFB6OUoyMENRaFRHeFl0UA?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-8316c191a6824538",
       "tracker": "solicitations",
       "title": "SKHY - Call",
@@ -17,6 +38,27 @@
         {
           "label": "Google Alerts web result",
           "url": "https://tools.optionsai.com/companies/SKHY/news/bullish-trades/LONG_CALL"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "news-65f98f5c6404fbc5",
+      "tracker": "solicitations",
+      "title": "ROSEN, LEADING TRIAL ATTORNEYS, Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-20",
+      "firstSeen": "2026-12-22",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "TMX Newsfile",
+      "summary": "ROSEN, LEADING TRIAL ATTORNEYS, Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY TMX Newsfile Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQR00wYnlybUtNWnowRXpHSlBRLXdmekd2SmRmOWxGX1Jmb0lhQThhVVhSX0NfOE5RN0paTWhJaER4YjB4RjVPbEJfaFZwd1FTZU9fQTdnYl81R2t4c1YxRkx1c0tySGV3Y0pPQTRJRk1LM2ZBUDFZU2VKX0dzUC01UHdnZzh4WnMxQksyX3MxdFV0Ri10U1MwZGpRUHYxWXVfRmhjMFlpWTAzVzRReUwzVzRXa21ZNDJVODVlWWs3Vjl3V05RUy1vdHVPVUJHdmdwLUU0d2U4TGE4NjF0TFViTnpudXVsdW1YNjRlZEkyV1p2S0FqSnZNdTM5ZDU?oc=5"
         }
       ],
       "baseline": false
@@ -3974,47 +4016,47 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-22T06:50:33Z",
-      "lastAttemptAt": "2026-12-22T06:50:33Z",
-      "outcome": "success",
-      "summary": "80 matched records; 0 source failures. Leads require review."
+      "lastAttemptAt": "2026-12-22T21:32:48Z",
+      "outcome": "failed",
+      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-22T06:50:33Z",
-      "lastAttemptAt": "2026-12-22T06:50:33Z",
+      "lastSuccessAt": "2026-12-22T21:32:48Z",
+      "lastAttemptAt": "2026-12-22T21:32:48Z",
       "outcome": "success",
-      "summary": "23 matched records; 0 source failures. Leads require review."
+      "summary": "24 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-22T06:50:33Z",
-      "lastAttemptAt": "2026-12-22T06:50:33Z",
+      "lastSuccessAt": "2026-12-22T21:32:48Z",
+      "lastAttemptAt": "2026-12-22T21:32:48Z",
       "outcome": "success",
       "summary": "28 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-22T06:50:33Z",
-      "lastAttemptAt": "2026-12-22T06:50:33Z",
-      "outcome": "partial",
-      "summary": "18/21 public listing pages retrieved across 15/18 firms; 2 SK hynix listing matches; 3 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-22T21:32:48Z",
+      "lastAttemptAt": "2026-12-22T21:32:48Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-22T06:50:33Z",
-      "lastAttemptAt": "2026-12-22T06:50:33Z",
+      "lastSuccessAt": "2026-12-22T21:32:48Z",
+      "lastAttemptAt": "2026-12-22T21:32:48Z",
       "outcome": "success",
-      "summary": "38 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 38 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "37 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 37 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-22T06:50:33Z",
-    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-22T21:32:48Z",
+    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. The federal docket check failed; see source status below. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
-      "hash": "41236a0863d0aacc4e740ee0a6557b9db2660609094e15d330e5f035db570099",
-      "lastChecked": "2026-12-22T06:50:33Z",
-      "lastChanged": null
+      "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
+      "lastChecked": "2026-12-22T21:32:48Z",
+      "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
 }
