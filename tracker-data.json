@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "webalert-1ad6b4852e738b5d",
+      "tracker": "solicitations",
+      "title": "Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of ...",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-22",
+      "firstSeen": "2026-12-23",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "NEW YORK, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Pomerantz LLP announces that a class action lawsuit has been filed against SK Hynix Inc. (“ SK hynix ” ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://pr.timesofsandiego.com/article/INVESTOR-ALERT-Pomerantz-Law-Firm-Reminds-Investors-with-Losses-on-their-Investment-in-SK-Hynix-Inc-of-Class-Action-Lawsuit-SKHY/6b2ac28395886b8aded649a8"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "news-a363260b6e96eeaf",
       "tracker": "solicitations",
       "title": "Rosen Law is investigating SK hynix over allege...",
@@ -206,6 +227,27 @@
         {
           "label": "Google Alerts web result",
           "url": "https://www.reddit.com/r/pcmasterrace/comments/1yja9ve/nand_flash_prices_plunged_20_in_a_week_and_sk/"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "news-fac42812b7303aef",
+      "tracker": "solicitations",
+      "title": "A securities law firm is investigating SK hynix after a price-fixing lawsuit against it proceeded and its stock fell over 7%.",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-13",
+      "firstSeen": "2026-12-23",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "Pluang",
+      "summary": "A securities law firm is investigating SK hynix after a price-fixing lawsuit against it proceeded and its stock fell over 7%. Pluang Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaTFEUE1NSVh6LWVITzcxclR0dGZSbDc4LXpzeG5oRTRfTXpyb2xJdjQ5cEdYc2J4RDg5MWtsNEdEdnJIS21UNnU3N1hYUC1uVzU0ak5uT2hHN3BVUVprVy14UXc1QkMtRTRWVUMyMm1IdHFBRzA4WGhpNFBRd1ZZQTRoZw?oc=5"
         }
       ],
       "baseline": false
@@ -1007,6 +1049,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMl8xRjRYZHlEbG1DOXVwa2ZENnFXTUswXy1rbHgwR1F0dTU1NzhXZ2Z0SVRCc0VRZWxUb015NVZSa2xDbE9GLUszdDNUbmpERFJLUmRmb2FKMnR0ekc1NUxuMzNDWlVqTURjREp5aVdyLVExRUJxWVlfamRTZW9xem9PS1VtZkdZRElLUHBGb2VURnBCcmhPVWowcWxXeGg1VC1iUUpNWmM1cDNHNGFLRWhBQm5uckplMUlCYmU0Tmt6Ukt5MVB4T3Ytd3B1TXZRbFNtWWVlQlB4UV92OUhBaVNCX3RlS1dZa3U5T2RXWk5tU1ZLUlBaaF9KbUR2dw?oc=5"
+        },
+        {
+          "label": "Google Alerts web result",
+          "url": "https://smb.theleesvilleleader.com/article/SK-hynix-Inc-Investor-News-If-You-Have-Suffered-Losses-in-SK-hynix-Inc-NASDAQ-SKHY-You-Are-Encouraged-to-Contact-The-Rosen-Law-Firm-About-Your-Rights/6b2ad79995886b8aded649df"
         }
       ],
       "baseline": true,
@@ -1022,6 +1068,7 @@
         "news-de86562558f67b80",
         "news-e698146628c00674",
         "rosen-securities-2026-11",
+        "webalert-a10aee7ee04235e2",
         "webalert-d55908db76b556fe",
         "webalert-f0370332a46f393e",
         "webalert-f1a34249624dda11"
@@ -4015,47 +4062,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-22T06:50:33Z",
-      "lastAttemptAt": "2026-12-22T21:32:48Z",
-      "outcome": "failed",
-      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
+      "lastSuccessAt": "2026-12-23T06:14:12Z",
+      "lastAttemptAt": "2026-12-23T06:14:12Z",
+      "outcome": "success",
+      "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-22T21:32:48Z",
-      "lastAttemptAt": "2026-12-22T21:32:48Z",
+      "lastSuccessAt": "2026-12-23T06:14:12Z",
+      "lastAttemptAt": "2026-12-23T06:14:12Z",
       "outcome": "success",
-      "summary": "24 matched records; 0 source failures. Leads require review."
+      "summary": "23 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-22T21:32:48Z",
-      "lastAttemptAt": "2026-12-22T21:32:48Z",
+      "lastSuccessAt": "2026-12-23T06:14:12Z",
+      "lastAttemptAt": "2026-12-23T06:14:12Z",
       "outcome": "success",
       "summary": "28 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-22T21:32:48Z",
-      "lastAttemptAt": "2026-12-22T21:32:48Z",
+      "lastSuccessAt": "2026-12-23T06:14:12Z",
+      "lastAttemptAt": "2026-12-23T06:14:12Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-22T21:32:48Z",
-      "lastAttemptAt": "2026-12-22T21:32:48Z",
+      "lastSuccessAt": "2026-12-23T06:14:12Z",
+      "lastAttemptAt": "2026-12-23T06:14:12Z",
       "outcome": "success",
-      "summary": "37 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 37 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "32 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 30 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-22T21:32:48Z",
-    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. The federal docket check failed; see source status below. State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-23T06:14:12Z",
+    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-22T21:32:48Z",
+      "lastChecked": "2026-12-23T06:14:12Z",
       "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
