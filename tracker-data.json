@@ -1,6 +1,48 @@
 {
   "records": [
     {
+      "id": "webalert-8e2922f7f4580437",
+      "tracker": "solicitations",
+      "title": "STOCKS | Jensen Huang Scandal Hits SK Hynix , SK Group Market Value Barely Holds ...",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-23",
+      "category": "Antitrust",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "... SK Hynix and Micron Technology to dismiss a class action alleging collusion to manipulate DRAM supply had put further pressure on investor ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://www.coinlive.com/zh/news-flash/1172931"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "webalert-2a89c52295295679",
+      "tracker": "solicitations",
+      "title": "southwest class action lawsuit ! # settlement # lawsuit # classaction #claim #sidehustle",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-23",
+      "category": "Other Litigation",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "... class action lawsuit ! # settlement # lawsuit # classaction #claim # ... \"Samsung, SK Hynix and Micron are facing a class action lawsuit in the ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://www.facebook.com/61579534942108/posts/southwest-class-action-lawsuit-settlement-lawsuit-classaction-claim-sidehustle/122136135518984498/"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-1ad6b4852e738b5d",
       "tracker": "solicitations",
       "title": "Pomerantz Law Firm Reminds Investors with Losses on their Investment in SK Hynix Inc. of ...",
@@ -11,7 +53,7 @@
       "status": "Unverified solicitation lead",
       "forum": "Web search result — prospective U.S. litigation (unverified)",
       "firm": "Google Alerts web result",
-      "summary": "NEW YORK, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Pomerantz LLP announces that a class action lawsuit has been filed against SK Hynix Inc. (“ SK hynix ” ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "summary": "of Class Action Lawsuit – SKHY. GlobeNewswire | Pomerantz LLP. Tuesday, December 22, 2026 at 10:33am PST. NEW ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
       "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
       "sources": [
         {
@@ -1165,6 +1207,10 @@
         {
           "label": "Google Alerts web result",
           "url": "https://smb.americanpress.com/article/NASDAQ-SKHY-Investigation-SK-hynix-Inc-Investors-are-Encouraged-to-Contact-Kessler-Topaz-Meltzer-andamp-Check-LLP/6b25d46595886b8aded64170"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcHJpY0dnR1Jld3ROV2JsQXVqMklsaHFCaE9wbElBREgxaVZFYjlvRk9uMEltYmdWMjJpdFJBanFkNUNISEZkeGljdnQ3MlFDTW9HQ0J3aDYtMHB4bGlMeXJDTjhSblRSMk5MOG1rNVdPdmhWRDJuMm1UZnJ1VGVXN0dPWFR0U0lQbXRVU1ZVbk9rMU5GZ3Q1ckp0WXNJbVBZSHl6dHJPTERGVmJYTFZkQ2F1YWNKQ0s1RW5JRktBQ1ktNS1DcjNaY2pZREdYWDRqY1dUVnZFOU9zSW03?oc=5"
         }
       ],
       "baseline": true,
@@ -1181,7 +1227,9 @@
         "news-aa93ac0c6afea939",
         "news-b0eaaf80a4c7d4f9",
         "news-b4bb64d4f3192b44",
+        "news-b7519ef527962416",
         "news-bb66d4d3ec995c7d",
+        "news-cab55b2ae57d9e87",
         "news-dd1fa0ae7188ca7d",
         "news-ebdcee64a6ad18ff",
         "news-eeb128130ac1165d",
@@ -1189,6 +1237,7 @@
         "webalert-805ace89cdd05fc3"
       ],
       "relatedHeadlines": [
+        "Kessler Topaz Investigates SK hynix Over Potential Securities Violations After Price-Fixing Lawsuit Advances - citybuzz -",
         "Kessler Topaz Investigates SK hynix Over Potential Securities Violations as Price-Fixing Suit Advances - citybuzz -",
         "NASDAQ: SKHY Investigation Alert: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
         "NASDAQ: SKHY Investigation Reminder: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
@@ -1512,7 +1561,7 @@
       "sources": [
         {
           "label": "Media filing report via Google News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTNhbTBPQXBFSlVydF9JbVFCZ2JsT0NReUI5UDZnOVNHaDh1R3B3cld5dU1FQUNXdUZ6NkN5c0ZMTVpTZUFuaWNjSTk0M005NmxUMXFVdUY5S0VFVmQtNkFYSTRId0U2U2hhRmgxX2VjSThITDV0RExqRUZJUkM1aG1nbXVYSUkxSjhoVzMtU3hVSEdmTWs4UjdlNko?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdmw2cHZaQTNWQ2wteVBRUENqdFVjZjB0c3NrdGFDd0VxUTFpV1d1S1ZsNVNPRG11WHJSZjNpSmFaQk96dTdFZ1ZiNEsyTlF5VHVLTVNqdFhSVi04aXhNcjFCSlpjcmZQS1NGQkRTY3ZxSTR1RzREWktFeTRrQzlxdXIxelg4c0l3LUxUd0ZGa3RhYzM1UWRRS1R2UU1SOEtr?oc=5"
         }
       ],
       "baseline": false
@@ -4063,46 +4112,46 @@
   "runs": {
     "cases": {
       "lastSuccessAt": "2026-12-23T06:14:12Z",
-      "lastAttemptAt": "2026-12-23T06:14:12Z",
-      "outcome": "success",
-      "summary": "80 matched records; 0 source failures. Leads require review."
+      "lastAttemptAt": "2026-12-23T21:22:58Z",
+      "outcome": "failed",
+      "summary": "All CourtListener searches failed: party:(hynix) page 1: The read operation timed out; party:(\"Hynix Semiconductor\") page 1: The read operation timed out; party:(solidigm) page 1: The read operation timed out"
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-23T06:14:12Z",
-      "lastAttemptAt": "2026-12-23T06:14:12Z",
+      "lastSuccessAt": "2026-12-23T21:22:58Z",
+      "lastAttemptAt": "2026-12-23T21:22:58Z",
       "outcome": "success",
-      "summary": "23 matched records; 0 source failures. Leads require review."
+      "summary": "24 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-23T06:14:12Z",
-      "lastAttemptAt": "2026-12-23T06:14:12Z",
-      "outcome": "success",
-      "summary": "28 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-23T21:22:58Z",
+      "lastAttemptAt": "2026-12-23T21:22:58Z",
+      "outcome": "partial",
+      "summary": "24 matched records; 1 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-23T06:14:12Z",
-      "lastAttemptAt": "2026-12-23T06:14:12Z",
+      "lastSuccessAt": "2026-12-23T21:22:58Z",
+      "lastAttemptAt": "2026-12-23T21:22:58Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-23T06:14:12Z",
-      "lastAttemptAt": "2026-12-23T06:14:12Z",
+      "lastSuccessAt": "2026-12-23T21:22:58Z",
+      "lastAttemptAt": "2026-12-23T21:22:58Z",
       "outcome": "success",
-      "summary": "32 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 30 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "35 Google Alerts entries examined across 7 feed(s); 4 unique solicitation candidates accepted; 31 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-23T06:14:12Z",
-    "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
+    "lastAttemptAt": "2026-12-23T21:22:58Z",
+    "note": "Free-source discovery active: case_news, solicitations, google_alerts, law_firms. The federal docket check failed; see source status below. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-23T06:14:12Z",
+      "lastChecked": "2026-12-23T21:22:58Z",
       "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
