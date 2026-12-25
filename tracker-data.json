@@ -1,6 +1,48 @@
 {
   "records": [
     {
+      "id": "webalert-a0184682d83a72c8",
+      "tracker": "solicitations",
+      "title": "Kaplan Fox Announces a Securities Class Action Filed Against SK hynix Inc. (SKHY)",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "- December 24, 2026) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against SK hynix Inc. (\" SK hynix \" or the ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://ayondo.com/en/nwfl/kaplan-fox-kilsheimer-llp/kaplan-fox-announces-a-securities-class-action-filed-against-sk-hynix-inc-skhy"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "webalert-22f336cc40315f82",
+      "tracker": "solicitations",
+      "title": "Samsung lawsuit : 5 open class actions with no settlement yet",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-24",
+      "firstSeen": "2026-12-25",
+      "category": "Antitrust",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "Samsung RAM price fixing class action . Class action says Samsung, SK hynix and Micron cut DRAM supply from Oct 2022. Dismissal denied Nov 14, 2026 ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://claimmoney.com/lawsuits/company/samsung-lawsuits/"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-8e2922f7f4580437",
       "tracker": "solicitations",
       "title": "STOCKS | Jensen Huang Scandal Hits SK Hynix , SK Group Market Value Barely Holds ...",
@@ -1586,8 +1628,8 @@
       "category": "Other Litigation",
       "status": "Unverified solicitation lead",
       "forum": "Public announcement or media report",
-      "firm": "BigGo Finance",
-      "summary": "DRAM Prices Surge 700% in Four Years: Micron, Samsung, SK Hynix Hit with US Class-Action Lawsuit Alleging 'RAMpocalypse' Conspiracy BigGo Finance Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "firm": "finance.biggo.com",
+      "summary": "DRAM Prices Surge 700% in Four Years: Micron, Samsung, SK Hynix Hit with US Class-Action Lawsuit Alleging 'RAMpocalypse' Conspiracy finance.biggo.com Check the original publication for a direct client solicitation; a news article does not prove a filing.",
       "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
       "sources": [
         {
@@ -3027,6 +3069,27 @@
       "baseline": false
     },
     {
+      "id": "cl-11399",
+      "tracker": "cases",
+      "title": "Samsung Electronics Co., Ltd. v. Elm 3DS Innovations, LLC",
+      "entity": "SK hynix or subsidiary (party-query result; verify exact party and role)",
+      "date": "2017-10-19",
+      "firstSeen": "2026-12-25",
+      "category": "Other Litigation",
+      "status": "Docket match — review",
+      "forum": "Court of Appeals for the Federal Circuit · 18-1082",
+      "firm": "Not established",
+      "summary": "Federal docket returned by a CourtListener party-name search. Review the court record to confirm entity identity, defendant status, and whether this is a new case.",
+      "scope": "U.S. federal CourtListener/RECAP docket coverage; incomplete and potentially delayed versus PACER.",
+      "sources": [
+        {
+          "label": "CourtListener federal docket",
+          "url": "https://www.courtlistener.com/docket/11399//"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "cl-11375",
       "tracker": "cases",
       "title": "Samsung Electronics Co., Ltd. v. Elm 3DS Innovations, LLC",
@@ -4184,47 +4247,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-25T06:24:11Z",
-      "lastAttemptAt": "2026-12-25T06:24:11Z",
+      "lastSuccessAt": "2026-12-25T21:22:20Z",
+      "lastAttemptAt": "2026-12-25T21:22:20Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-25T06:24:11Z",
-      "lastAttemptAt": "2026-12-25T06:24:11Z",
+      "lastSuccessAt": "2026-12-25T21:22:20Z",
+      "lastAttemptAt": "2026-12-25T21:22:20Z",
       "outcome": "success",
       "summary": "23 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-25T06:24:11Z",
-      "lastAttemptAt": "2026-12-25T06:24:11Z",
+      "lastSuccessAt": "2026-12-25T21:22:20Z",
+      "lastAttemptAt": "2026-12-25T21:22:20Z",
       "outcome": "success",
       "summary": "28 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-25T06:24:11Z",
-      "lastAttemptAt": "2026-12-25T06:24:11Z",
+      "lastSuccessAt": "2026-12-25T21:22:20Z",
+      "lastAttemptAt": "2026-12-25T21:22:20Z",
       "outcome": "partial",
-      "summary": "18/21 public listing pages retrieved across 15/18 firms; 2 SK hynix listing matches; 3 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
+      "summary": "19/21 public listing pages retrieved across 16/18 firms; 3 SK hynix listing matches; 2 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-25T06:24:11Z",
-      "lastAttemptAt": "2026-12-25T06:24:11Z",
+      "lastSuccessAt": "2026-12-25T21:22:20Z",
+      "lastAttemptAt": "2026-12-25T21:22:20Z",
       "outcome": "success",
-      "summary": "49 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 49 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "56 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 54 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-25T06:24:11Z",
+    "lastAttemptAt": "2026-12-25T21:22:20Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-25T06:24:11Z",
+      "lastChecked": "2026-12-25T21:22:20Z",
       "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
