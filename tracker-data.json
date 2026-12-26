@@ -4247,47 +4247,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-25T21:22:20Z",
-      "lastAttemptAt": "2026-12-25T21:22:20Z",
+      "lastSuccessAt": "2026-12-26T06:10:50Z",
+      "lastAttemptAt": "2026-12-26T06:10:50Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-25T21:22:20Z",
-      "lastAttemptAt": "2026-12-25T21:22:20Z",
-      "outcome": "success",
-      "summary": "23 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-26T06:10:50Z",
+      "lastAttemptAt": "2026-12-26T06:10:50Z",
+      "outcome": "partial",
+      "summary": "21 matched records; 2 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-25T21:22:20Z",
-      "lastAttemptAt": "2026-12-25T21:22:20Z",
-      "outcome": "success",
-      "summary": "28 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-26T06:10:50Z",
+      "lastAttemptAt": "2026-12-26T06:10:50Z",
+      "outcome": "partial",
+      "summary": "16 matched records; 1 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-25T21:22:20Z",
-      "lastAttemptAt": "2026-12-25T21:22:20Z",
-      "outcome": "partial",
-      "summary": "19/21 public listing pages retrieved across 16/18 firms; 3 SK hynix listing matches; 2 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-26T06:10:50Z",
+      "lastAttemptAt": "2026-12-26T06:10:50Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-25T21:22:20Z",
-      "lastAttemptAt": "2026-12-25T21:22:20Z",
+      "lastSuccessAt": "2026-12-26T06:10:50Z",
+      "lastAttemptAt": "2026-12-26T06:10:50Z",
       "outcome": "success",
-      "summary": "56 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 54 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "46 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 44 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-25T21:22:20Z",
+    "lastAttemptAt": "2026-12-26T06:10:50Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-25T21:22:20Z",
+      "lastChecked": "2026-12-26T06:10:50Z",
       "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
