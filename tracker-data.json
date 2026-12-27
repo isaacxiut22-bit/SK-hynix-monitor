@@ -1149,6 +1149,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNjFDSDRwdVNkWFdudjRTVGtUVHdWckJBSjVnbm9rZHBBM3VULVJtMUV4ZUtiYWhmckZlSmEtcE5jZGl0Q0YzRnRkVG9Nb05ZczREQ3lsNUEtTW9RUUlkQWpNczhZLWVIVzFUejFXdzIydVRKYUpkS1A5YTV2bnlzd1pGSk10XzFaaVI1aWRmeGtLWDlNVnBUZzVKVTRGOHdrSWhjYy1HN3hDSnlONlZHNmc4RTlnZDVkX1llV3FHRVNXOWFoT1BRUjJNZEkxaGdVMG56Z3pmaUx5TFdCWnllUllEREp5aDUzbk1BaVk5MXNMV18yODJQcFpYRFdXZw?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQUpQbzNNQWoycmZ5OWc0SGZsZmJpT3pHcU5xT1lrbjdjUHhOZW5HZHRTRG5rMHNraThUclppV1AtTzNvanVvMWVaMjFWLXloZGV0VFdDdnV1QXh5WHpqQ0JoLTZZMHV2RTBIWkI1eTZaWExMUXVsdnkzbFNuaDJyeTNyN1ZhZXgtbjlWMkVTaVpQNHktYXRxc3k0bzhvZFBSOTBwOXp0UmhaNk1uMlA1ZFBCU3Z0bkRYT214QzBIeWhCeEMxT0c4Yk1jOG1oUWtNQmVEN2hjdVpLbUx1TjRLMjRpWmxmaTJfdGZHcWdqQXVmS3JmazJYam5R?oc=5"
         }
       ],
       "baseline": true,
@@ -1161,6 +1165,7 @@
         "news-6f519d797cbbc3b6",
         "news-afe901278ee6fe81",
         "news-b0c4d5ee68a83af7",
+        "news-c6b68cc8af6e4ff9",
         "news-de86562558f67b80",
         "news-e698146628c00674",
         "rosen-securities-2026-11",
@@ -1638,8 +1643,8 @@
       "category": "Other Litigation",
       "status": "Unverified solicitation lead",
       "forum": "Public announcement or media report",
-      "firm": "finance.biggo.com",
-      "summary": "DRAM Prices Surge 700% in Four Years: Micron, Samsung, SK Hynix Hit with US Class-Action Lawsuit Alleging 'RAMpocalypse' Conspiracy finance.biggo.com Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "firm": "BigGo Finance",
+      "summary": "DRAM Prices Surge 700% in Four Years: Micron, Samsung, SK Hynix Hit with US Class-Action Lawsuit Alleging 'RAMpocalypse' Conspiracy BigGo Finance Check the original publication for a direct client solicitation; a news article does not prove a filing.",
       "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
       "sources": [
         {
@@ -1918,6 +1923,27 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVkQzYzBoUE5LQTg5VXNVc1FzSVUyRWJmUVpZbFRFUDJHekpaSTRqM0xXX19UMEs2ZnBIaG5aeXdlRFBBd05TbEtvX0x5ekdPVUZydGNBeE56WHlPa1RYTjc3V1c1M0VvcENHLUZLNDBSV0d4NnRZbGkxM3VJcHBiWUlPODZvMXlUNDI0RUItaVc1LTFiU0RlYm1SN0FUWU0?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "filingnews-e513ca3d6b6ece02",
+      "tracker": "cases",
+      "title": "The memory crisis heads to court as class-action lawsuit filed against Samsung, SK Hynix, and Micron - Yahoo Finance",
+      "entity": "SK hynix or subsidiary (media reference; verify role)",
+      "date": "2026-06-29",
+      "firstSeen": "2026-12-27",
+      "category": "Other Litigation",
+      "status": "Unverified filing report",
+      "forum": "Court and filing jurisdiction unverified",
+      "firm": "Yahoo Finance",
+      "summary": "The memory crisis heads to court as class-action lawsuit filed against Samsung, SK Hynix, and Micron Yahoo Finance This is a media-source lead; verify court, docket number, party role and original filing.",
+      "scope": "May concern federal or state court; NOT identified from a court docket.",
+      "sources": [
+        {
+          "label": "Media filing report via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb0RkZUliUjRYZFRMSVFGRWZkaGFnczlCMnQwb09tQmJlamRkOVRWeEtjT2dlUE5hVU96VVM3N09jUUVTcjhDQjNzbEJPdmFnem02WmVHMjRrQUFwUkNjeVZ3SWhjUTAyeUw3ZlJLWkFpRVE1MEU2dHV0QXQyOC1vT3NYUVdpN3gxZm5BNDJyT1FyMWtVbmxZ?oc=5"
         }
       ],
       "baseline": false
@@ -4257,47 +4283,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-26T20:11:39Z",
-      "lastAttemptAt": "2026-12-26T20:11:39Z",
+      "lastSuccessAt": "2026-12-27T00:55:44Z",
+      "lastAttemptAt": "2026-12-27T00:55:44Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-26T20:11:39Z",
-      "lastAttemptAt": "2026-12-26T20:11:39Z",
+      "lastSuccessAt": "2026-12-27T00:55:44Z",
+      "lastAttemptAt": "2026-12-27T00:55:44Z",
       "outcome": "success",
       "summary": "23 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-26T20:11:39Z",
-      "lastAttemptAt": "2026-12-26T20:11:39Z",
+      "lastSuccessAt": "2026-12-27T00:55:44Z",
+      "lastAttemptAt": "2026-12-27T00:55:44Z",
       "outcome": "success",
-      "summary": "16 matched records; 0 source failures. Leads require review."
+      "summary": "30 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-26T20:11:39Z",
-      "lastAttemptAt": "2026-12-26T20:11:39Z",
+      "lastSuccessAt": "2026-12-27T00:55:44Z",
+      "lastAttemptAt": "2026-12-27T00:55:44Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-26T20:11:39Z",
-      "lastAttemptAt": "2026-12-26T20:11:39Z",
+      "lastSuccessAt": "2026-12-27T00:55:44Z",
+      "lastAttemptAt": "2026-12-27T00:55:44Z",
       "outcome": "success",
-      "summary": "33 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 33 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "36 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 36 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-26T20:11:39Z",
+    "lastAttemptAt": "2026-12-27T00:55:44Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-26T20:11:39Z",
+      "lastChecked": "2026-12-27T00:55:44Z",
       "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
