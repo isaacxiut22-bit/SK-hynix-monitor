@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "webalert-5998f862ee22aba5",
+      "tracker": "solicitations",
+      "title": "ROSEN, NATIONAL TRIAL LAWYERS, Encourages Trip.com Group Limited Investors to ...",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "1 by ISS Securities Class Action Services for number of securities class action settlements in 2017. ... Notice of Investigation of SKHY: SK hynix Inc. Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://www.centralcharts.com/en/news/5912863-rosen-national-trial-lawyers-encourages-trip-com-group-limited-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-tcom"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-a0184682d83a72c8",
       "tracker": "solicitations",
       "title": "Kaplan Fox Announces a Securities Class Action Filed Against SK hynix Inc. (SKHY)",
@@ -1153,6 +1174,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQUpQbzNNQWoycmZ5OWc0SGZsZmJpT3pHcU5xT1lrbjdjUHhOZW5HZHRTRG5rMHNraThUclppV1AtTzNvanVvMWVaMjFWLXloZGV0VFdDdnV1QXh5WHpqQ0JoLTZZMHV2RTBIWkI1eTZaWExMUXVsdnkzbFNuaDJyeTNyN1ZhZXgtbjlWMkVTaVpQNHktYXRxc3k0bzhvZFBSOTBwOXp0UmhaNk1uMlA1ZFBCU3Z0bkRYT214QzBIeWhCeEMxT0c4Yk1jOG1oUWtNQmVEN2hjdVpLbUx1TjRLMjRpWmxmaTJfdGZHcWdqQXVmS3JmazJYam5R?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQS2JKQXc2dkhXZ3QwcktKekdBYUUyTkhJeUU3S3ZZTnBZbzhsZUszQ1l0S1NXVFotUzFPamdXNkpyU2V3bldiOXVlU09FM211R1dPVGk1bmZ6RWhwcFg1SWFLTUx5QURPMFUzZU5GNFZmSjhuOVdtNUVDLXlTVmhQQ2w5X0JYWVAyRWY2QmZTaENjZVU5d0RPU2l3ZGpxdFljbmxBdWJUS2drUTFuNzBHSUJyUVg3M2s5UFczVE5Ra3JyRDVJdjRwd095RklCT2hNNUs5VUpfRE80SjhKZVlrNFhhcnhkVl82VTVZYWNnM3lQb0RxVWJ0ZVB2NzNaYWotdU1fYy1xYnNDRVB0Z0xmemh1Mk9lRXNlc3gwMXc5UGVzbmM3OEtwRXhmcW5IQnVM?oc=5"
         }
       ],
       "baseline": true,
@@ -1276,6 +1301,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNREVIWVN3OXVBaTFEZkN0WjRtT1BNbDVUOEpETEEwRFBZRnAteldBOUFkbWVnaFhnemtickRJQ0ZPcHJMYkpZc1VnUFFIc1BIYTFhZTIyellGd2d5NHRaNzNnSEl5ZVdwNlNLM2dVMnhVYW9xb3BmeE9rcTlabXNkZWxLeklQQVdBakJvOFBkUjdiT2dhVnhwek4zY2RoSjhYX0FJdFVwN2xjaEJFZ2F0R3dwdE5GX1pmSk5BWWFqWHU5QUc4N0NZb3YyUllFTjRydU5hQy15dnUyQk1NUU5xU2thQzBxZWlXazBMdXJheG5Ca3owT2hTNGp6VU9GSWttcFNWamllcW1HV1Bv?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNkFENjNObFFyeEtpRzZibzRxUnZQVnQxMXpELXhMa2ZMVC1PVEMxbDFoT1pkbDIxRnU0a0o1M3dYZnBXSFpRZXlJOGVBV08xZ09RZmtqZTE2SlRsTXEzaWp1NjZUc001c2hmaEx0MVI1bDNTRW5uOTE2YjJxWUlBcE9NYllrX296NFZlUG02RnpscVlobll5ZF9odGxwQWh3M05NVDd3eXR5TlZGRGFocVFab29EcE11SmctSmdIOUFzczNrY0hfdl85ZWY3bmdsa0g5Tjc5VjcwbmRBbnVYTVRJNDFVNzJwSy1kWHIyM2pDZjVScVE?oc=5"
         }
       ],
       "baseline": true,
@@ -1288,6 +1317,7 @@
         "news-4dbf1d92c1a4fd20",
         "news-637a1ca62e89c3ad",
         "news-78e86e3fbcdb2cc1",
+        "news-92182c2acd12f2c9",
         "news-9a6111127075384e",
         "news-a07c9f3e32781397",
         "news-aa93ac0c6afea939",
@@ -4283,47 +4313,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-27T00:55:44Z",
-      "lastAttemptAt": "2026-12-27T00:55:44Z",
+      "lastSuccessAt": "2026-12-27T10:29:10Z",
+      "lastAttemptAt": "2026-12-27T10:29:10Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-27T00:55:44Z",
-      "lastAttemptAt": "2026-12-27T00:55:44Z",
+      "lastSuccessAt": "2026-12-27T10:29:10Z",
+      "lastAttemptAt": "2026-12-27T10:29:10Z",
       "outcome": "success",
-      "summary": "23 matched records; 0 source failures. Leads require review."
+      "summary": "22 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-27T00:55:44Z",
-      "lastAttemptAt": "2026-12-27T00:55:44Z",
+      "lastSuccessAt": "2026-12-27T10:29:10Z",
+      "lastAttemptAt": "2026-12-27T10:29:10Z",
       "outcome": "success",
-      "summary": "30 matched records; 0 source failures. Leads require review."
+      "summary": "29 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-27T00:55:44Z",
-      "lastAttemptAt": "2026-12-27T00:55:44Z",
+      "lastSuccessAt": "2026-12-27T10:29:10Z",
+      "lastAttemptAt": "2026-12-27T10:29:10Z",
       "outcome": "success",
       "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-27T00:55:44Z",
-      "lastAttemptAt": "2026-12-27T00:55:44Z",
+      "lastSuccessAt": "2026-12-27T10:29:10Z",
+      "lastAttemptAt": "2026-12-27T10:29:10Z",
       "outcome": "success",
-      "summary": "36 Google Alerts entries examined across 7 feed(s); 0 unique solicitation candidates accepted; 36 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "49 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 48 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-27T00:55:44Z",
+    "lastAttemptAt": "2026-12-27T10:29:10Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-27T00:55:44Z",
+      "lastChecked": "2026-12-27T10:29:10Z",
       "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
