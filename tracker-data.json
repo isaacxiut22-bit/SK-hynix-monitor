@@ -1190,6 +1190,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQQllENWVWbk42UXFZOUw2Nld3eHdBSzBwcUV0R2xZVlphM1JJLTZ3NjFxeEZwZkE5ck9aYldWM2NVQkdIeV9zdEFBYnR1R1A2R3NJb29XVm9Ldzl1ZVdzZmFkZFhFZC1HcVJuLWdER3BjWm5McFNWTlcyWC1CeWJEU3RHNVRzQThiVGppXzc2clI5Z2hDQ3ZCWDBud0syYkh2Y3VIbGxRTVhGajFYeWd1b0NBYTU5a0E2Z3U0VFNxYnVHM2U4VWJfSXNBQjNsTUdFUFNPSy1hUmdFdnQzMUxkeXpOQXJpaGZxQUJtVEptUnc3RC0tbThHdmZrem9EMjE5UDV1aVQ4TnNQblRCMHFKWXRKZGtlS2NseVRmN0xyU1Q5SE5JOU01d21KbG84dExn?oc=5"
+        },
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWHJXeW84M0haZnpnWHZpdWRRaW05eEd5YWdQWlUtUmFldjNreWdrWUZBMVhKNWFVYnVNQ1VhdDNlV0VjZzA2cl9Ca1BPa1NNSkdKM0FZUUt0eTR4U0FRbndSc194ZDNVNDZqTmRqS18yU1dvLXA5SlhjbHBiQ0g2M2ctbmVTNUJoV0NKcTExb0lfOGpjb0hMenFCVGkzN1R5dGlYNVlGRk5jSjVxSEJlVlZxSkk5dmtTdzJoTTA4cExtdXFZcy1jUElLLUMxV1MtNWFFY3NrTG5GY1kxcjA2VVBRakIxNWtqUG8tcmo5Mk5IZ0FiZmQzZ05wY2ZGN1pHVVBZSEVqMTBfeFJ6WGE0NUpYYndYdDRINGhLTFd3bHJlaWEwaS1kVDFGTlFJQWlNN0VqOFNfZHlPZw?oc=5"
         }
       ],
       "baseline": true,
@@ -1204,6 +1208,7 @@
         "news-b0c4d5ee68a83af7",
         "news-ba6d92a398ef4f4a",
         "news-c6b68cc8af6e4ff9",
+        "news-c7a9bf4688b0a6b4",
         "news-de86562558f67b80",
         "news-e698146628c00674",
         "rosen-securities-2026-11",
@@ -1218,6 +1223,7 @@
         "If You Have Suffered Losses in SK hynix Inc. (NASDAQ: SKHY), You Are Encouraged to ...",
         "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action ...",
         "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
+        "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY - Charleston Gazette-Mail",
         "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY - Laurel Leader-Call",
         "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY - herald-dispatch.com",
         "Rosen Law Firm is investigating potential securities claims over allegations that SK hynix may have misled investors.",
@@ -4328,47 +4334,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-28T01:20:09Z",
-      "lastAttemptAt": "2026-12-28T01:20:09Z",
+      "lastSuccessAt": "2026-12-28T11:50:11Z",
+      "lastAttemptAt": "2026-12-28T11:50:11Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-28T01:20:09Z",
-      "lastAttemptAt": "2026-12-28T01:20:09Z",
+      "lastSuccessAt": "2026-12-28T11:50:11Z",
+      "lastAttemptAt": "2026-12-28T11:50:11Z",
       "outcome": "success",
-      "summary": "23 matched records; 0 source failures. Leads require review."
+      "summary": "24 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-28T01:20:09Z",
-      "lastAttemptAt": "2026-12-28T01:20:09Z",
+      "lastSuccessAt": "2026-12-28T11:50:11Z",
+      "lastAttemptAt": "2026-12-28T11:50:11Z",
       "outcome": "success",
-      "summary": "30 matched records; 0 source failures. Leads require review."
+      "summary": "31 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-28T01:20:09Z",
-      "lastAttemptAt": "2026-12-28T01:20:09Z",
-      "outcome": "partial",
-      "summary": "16/21 public listing pages retrieved across 14/18 firms; 2 SK hynix listing matches; 5 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
+      "lastSuccessAt": "2026-12-28T11:50:11Z",
+      "lastAttemptAt": "2026-12-28T11:50:11Z",
+      "outcome": "success",
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-28T01:20:09Z",
-      "lastAttemptAt": "2026-12-28T01:20:09Z",
+      "lastSuccessAt": "2026-12-28T11:50:11Z",
+      "lastAttemptAt": "2026-12-28T11:50:11Z",
       "outcome": "success",
-      "summary": "53 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 51 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "53 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 51 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-28T01:20:09Z",
+    "lastAttemptAt": "2026-12-28T11:50:11Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-28T01:20:09Z",
+      "lastChecked": "2026-12-28T11:50:11Z",
       "lastChanged": "2026-12-22T21:32:48Z"
     }
   }
