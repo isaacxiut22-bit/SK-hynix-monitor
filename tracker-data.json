@@ -1,6 +1,69 @@
 {
   "records": [
     {
+      "id": "webalert-20ec69041891c267",
+      "tracker": "solicitations",
+      "title": "SKHY Investors Have Opportunity to Join SK hynix Inc. Fraud Investigation with SBS Law",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "(“ SK hynix ” or “the Company”) (NASDAQ: SKHY) for violations of the securities laws. INVESTIGATION DETAILS: The investigation focuses on whether the ... Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://ayondo.com/en/bwr/KR7000660001/sk-hynix/skhy-investors-have-opportunity-to-join-sk-hynix-inc-fraud-investigation-with-sbs-law-20261228747386r1"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "news-b7705b37f800c51f",
+      "tracker": "solicitations",
+      "title": "SKHY Investors Have Opportunity to Join SK hynix Inc. Fraud Investigation with SBS Law",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "category": "Securities",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "Business Wire",
+      "summary": "SKHY Investors Have Opportunity to Join SK hynix Inc. Fraud Investigation with SBS Law Business Wire Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZmtoekJfLXFLaXlLd0FzalROMFpBTGoyOGtrYXhKVEx5dnZVb3poZjdhZFRjVTJocWc2b2lDSUVDeHRydmtvMWt1SFhFaVRTQ01ORUNoVnpkbGozT2kxMV8yZXNpRmdBR1VPUGJkekJNbkM2bEt3SzV2ekc3U3FEQzBGT2N5RHA0WkFHbzNycUwwRmlYcmYxVlB4Z1ZZNENuY19GcHlUOWRYWXZVVnZud09na3E0cVl2LWp1ZEUyUURUTFkyZUpjazR3U0xYZmY5NXdBZW5WNXlEekU?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "news-71fc369295a52735",
+      "tracker": "solicitations",
+      "title": "Robbins LLP Urges SKHY Stockholders Who Lost Money Investing in SK Hynix Inc. to Contact the Firm for Information About Leading the Class Action",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "category": "Other Litigation",
+      "status": "Unverified solicitation lead",
+      "forum": "Public announcement or media report",
+      "firm": "PR Newswire",
+      "summary": "Robbins LLP Urges SKHY Stockholders Who Lost Money Investing in SK Hynix Inc. to Contact the Firm for Information About Leading the Class Action PR Newswire Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google News RSS discovery; not a court docket or verified firm outreach.",
+      "sources": [
+        {
+          "label": "News/press-release source via Google News",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQNEV1d3RlMUI5Yk81MzB5enIzbFVkbzRvVjBQazFUaDdVUVYyc25GTGFOZlZPQ2luc3JOTkhHbWhVZEY3MXl5R0gwTjJCcUhQejVfNlBhdm9idEtmd1NzUjZmVzRscWJXRXZ5dEVJSUN0bnNyRC1ySXZKejhtVUNKOXQyZS1iTmRaZko3b3A5SWhHaFZDZ3dmbEVycWdLZFNnRk9BQ0I1UEJuZVZHUnNWMVFvbVVlaEhiMUpmVWh2ZDEzdmlJcnlIUUZoaFNicFpJajdZWEc1WVVFMktWNllwZGNUWWhOUnhKRjZXbl80bDZIb3BhTVFENjFoa2ZKQV9GM3VfNDQyT2ZuVkVkZ1ZXOUcxRFRBQnRzNkN3Zm9SU3dGd0lxM0E?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-5998f862ee22aba5",
       "tracker": "solicitations",
       "title": "ROSEN, NATIONAL TRIAL LAWYERS, Encourages Trip.com Group Limited Investors to ...",
@@ -1194,6 +1257,10 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWHJXeW84M0haZnpnWHZpdWRRaW05eEd5YWdQWlUtUmFldjNreWdrWUZBMVhKNWFVYnVNQ1VhdDNlV0VjZzA2cl9Ca1BPa1NNSkdKM0FZUUt0eTR4U0FRbndSc194ZDNVNDZqTmRqS18yU1dvLXA5SlhjbHBiQ0g2M2ctbmVTNUJoV0NKcTExb0lfOGpjb0hMenFCVGkzN1R5dGlYNVlGRk5jSjVxSEJlVlZxSkk5dmtTdzJoTTA4cExtdXFZcy1jUElLLUMxV1MtNWFFY3NrTG5GY1kxcjA2VVBRakIxNWtqUG8tcmo5Mk5IZ0FiZmQzZ05wY2ZGN1pHVVBZSEVqMTBfeFJ6WGE0NUpYYndYdDRINGhLTFd3bHJlaWEwaS1kVDFGTlFJQWlNN0VqOFNfZHlPZw?oc=5"
+        },
+        {
+          "label": "Google Alerts web result",
+          "url": "https://www.wvnews.com/author/by-the-rosen-law-firm-p-a"
         }
       ],
       "baseline": true,
@@ -1214,12 +1281,14 @@
         "rosen-securities-2026-11",
         "webalert-a10aee7ee04235e2",
         "webalert-ab81ba86583244f7",
+        "webalert-b6db5923f277a1e4",
         "webalert-d55908db76b556fe",
         "webalert-e3c601e9acc64b1e",
         "webalert-f0370332a46f393e",
         "webalert-f1a34249624dda11"
       ],
       "relatedHeadlines": [
+        "By THE ROSEN LAW FIRM, P. A., Reporter",
         "If You Have Suffered Losses in SK hynix Inc. (NASDAQ: SKHY), You Are Encouraged to ...",
         "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action ...",
         "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
@@ -1596,6 +1665,27 @@
         {
           "label": "Media filing report via Google News",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMDNvQ2tzNUJzaFJVU2dGb2xKc2dFQm9wQWpIWlk5X09rZXdkUVFYb3FQVUxZZU5LLVNKSWNNbHBOVXJSZDdvYTMtVVFfU0MzNVR5eXBGdU9ySW54eS1GUkhDTVlEZl9qQXpZLVFOQS1zYWdFTnZRcDFTU3JRb1laRi0tOA?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "filingnews-96363e98ba945dd3",
+      "tracker": "cases",
+      "title": "Samsung Electronics, SK Hynix, Micron sued in US over DRAM supply shift to AI memory - ET Manufacturing",
+      "entity": "SK hynix or subsidiary (media reference; verify role)",
+      "date": "2026-07-01",
+      "firstSeen": "2026-12-29",
+      "category": "Other Litigation",
+      "status": "Unverified filing report",
+      "forum": "Court and filing jurisdiction unverified",
+      "firm": "ET Manufacturing",
+      "summary": "Samsung Electronics, SK Hynix, Micron sued in US over DRAM supply shift to AI memory ET Manufacturing This is a media-source lead; verify court, docket number, party role and original filing.",
+      "scope": "May concern federal or state court; NOT identified from a court docket.",
+      "sources": [
+        {
+          "label": "Media filing report via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdU1mNTcxRElyaTd2MGRqSWNkbDUwWFdubnRSakJTZkItekpyTFZUWGduVFhlX3gxSkxZdFFxN1NrTXRwS0pzVUt3blcwZ0pjS3JNal9tZ2lPTXZfb1NnTXplUFVUV01kNEtabUJ2UTczd2xjcFdzTVQ3VVdnSXlKVjlHclRLOElVOHZEN2xjUXAzbmFrcEpCelVndnhvcDcyV1dwRzdkRTdhUmtCZnh2Rkg0QlRnNk5ncDJDdXV2aTZqbTNONWk2dmYtTXpYRHhXZ3N1UG9yQ1duUGxTQVVhZ2xncnlPX0IwSEtZNNIB8gFBVV95cUxORndBejZoRzdXOUllTjVrcEtmeE5hNl8zenJFWlotenlYeWYtbU9xYUV1anBFTHoxVlU3QWVReW9Zamh5VWZpQnUyMXlVN0lKQWI1QnhBbjMtUTJOYllEaWpuR0V1Z0lFaVFGejRFU0hvcENLdTJwNG1FUWUxb3UzTnR5R2tuTktSWE80bnpvYm5vMnlkb3RTMi1qUlUxZ2tHbklEUXFCNGNySFZmUlBCYXlTenFMT2tTU1JrOVplWVBTWTAyb25LUTJFUERubkxaLUVlcExqaDV4MzRUTWRENy1KNDZCX0RzY3JsMmxWMUpjQQ?oc=5"
         }
       ],
       "baseline": false
@@ -4334,48 +4424,48 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-28T11:50:11Z",
-      "lastAttemptAt": "2026-12-28T11:50:11Z",
+      "lastSuccessAt": "2026-12-29T00:39:23Z",
+      "lastAttemptAt": "2026-12-29T00:39:23Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-28T11:50:11Z",
-      "lastAttemptAt": "2026-12-28T11:50:11Z",
+      "lastSuccessAt": "2026-12-29T00:39:23Z",
+      "lastAttemptAt": "2026-12-29T00:39:23Z",
       "outcome": "success",
       "summary": "24 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-28T11:50:11Z",
-      "lastAttemptAt": "2026-12-28T11:50:11Z",
+      "lastSuccessAt": "2026-12-29T00:39:23Z",
+      "lastAttemptAt": "2026-12-29T00:39:23Z",
       "outcome": "success",
-      "summary": "31 matched records; 0 source failures. Leads require review."
+      "summary": "32 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-28T11:50:11Z",
-      "lastAttemptAt": "2026-12-28T11:50:11Z",
+      "lastSuccessAt": "2026-12-29T00:39:23Z",
+      "lastAttemptAt": "2026-12-29T00:39:23Z",
       "outcome": "success",
-      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-22T21:32:48Z (review required). This does not search the firms' entire websites."
+      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 0 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-29T00:39:23Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-28T11:50:11Z",
-      "lastAttemptAt": "2026-12-28T11:50:11Z",
+      "lastSuccessAt": "2026-12-29T00:39:23Z",
+      "lastAttemptAt": "2026-12-29T00:39:23Z",
       "outcome": "success",
-      "summary": "53 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 51 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "54 Google Alerts entries examined across 7 feed(s); 3 unique solicitation candidates accepted; 50 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-28T11:50:11Z",
+    "lastAttemptAt": "2026-12-29T00:39:23Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
-      "hash": "ea5c0b72da282159e752bc488f2930cfb1bfc87f958b22b5595ee42475b527b4",
-      "lastChecked": "2026-12-28T11:50:11Z",
-      "lastChanged": "2026-12-22T21:32:48Z"
+      "hash": "cd71a9242ae09a3b0fce852c3fc2908a46b5f3e93326b730419a4bc6cdd2650c",
+      "lastChecked": "2026-12-29T00:39:23Z",
+      "lastChanged": "2026-12-29T00:39:23Z"
     }
   }
 }
