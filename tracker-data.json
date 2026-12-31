@@ -1,6 +1,27 @@
 {
   "records": [
     {
+      "id": "webalert-2c83c0ba1f11d93e",
+      "tracker": "solicitations",
+      "title": "SK Hynix Lawsuit: DRAM Price Case, IPO Class Action, Patent Suits",
+      "entity": "SK hynix or subsidiary (unverified reference)",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "category": "IP",
+      "status": "Unverified solicitation lead",
+      "forum": "Web search result — prospective U.S. litigation (unverified)",
+      "firm": "Google Alerts web result",
+      "summary": "SK hynix lawsuit, December 2026: a DRAM price case that survived dismissal, an IPO investor class action and a run of patent suits. Check the original publication for a direct client solicitation; a news article does not prove a filing.",
+      "scope": "Google Alerts Web RSS discovery. A web result does not establish a direct solicitation or filed lawsuit.",
+      "sources": [
+        {
+          "label": "Google Alerts web result",
+          "url": "https://settlementinsight.com/sk-hynix-lawsuit"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "webalert-9e4bd1257dc93c0b",
       "tracker": "solicitations",
       "title": "AMD stock at 28x expected earnings while SK hynix trades at 3x",
@@ -500,6 +521,27 @@
         {
           "label": "News/press-release source via Google News",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaTFEUE1NSVh6LWVITzcxclR0dGZSbDc4LXpzeG5oRTRfTXpyb2xJdjQ5cEdYc2J4RDg5MWtsNEdEdnJIS21UNnU3N1hYUC1uVzU0ak5uT2hHN3BVUVprVy14UXc1QkMtRTRWVUMyMm1IdHFBRzA4WGhpNFBRd1ZZQTRoZw?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
+      "id": "filingnews-4bb0d1d45fc41b1e",
+      "tracker": "cases",
+      "title": "Why Is SK Hynix (KOSE:A000660) Being Sued Over Its 2026 IPO? - Simply Wall St",
+      "entity": "SK hynix or subsidiary (media reference; verify role)",
+      "date": "2026-12-12",
+      "firstSeen": "2026-12-31",
+      "category": "Other Litigation",
+      "status": "Unverified filing report",
+      "forum": "Court and filing jurisdiction unverified",
+      "firm": "Simply Wall St",
+      "summary": "Why Is SK Hynix (KOSE:A000660) Being Sued Over Its 2026 IPO? Simply Wall St This is a media-source lead; verify court, docket number, party role and original filing.",
+      "scope": "May concern federal or state court; NOT identified from a court docket.",
+      "sources": [
+        {
+          "label": "Media filing report via Google News",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeEFjMlh1M2tzTkVMaTIxYmp3cU0wYUhxNE1lcXVEd0xTMERFNkhSRW0wMUxLbUxwUkV1OThTMldLWUR2aFdJbDgtNDhOUVl4ZHlnRFF3SFV2VDE4MXlIbml0VEVNNi1IMDZsdF9KM3F6WE5OczN3Y0dUQ2JfdW5MdWt1ck9SSVcwdzN4aVBUMjNveFFhM3JERW5lZS01MjVvbGcwalNPQ0NZQUNpYTdPR3RHRGlCc2RwLTJSZWdGS3hyMVNOdk1fNnJWRFA1SFc2SzdV0gHYAUFVX3lxTE9FTGJpaWl3cU15b20tYnkxM0t6V0poUlRRSW1URVBIaU55RDN6QXdPQmsyVGlBUEItMlhFbnlVZV9RX0FwM0hycHhySUctQjYtajJKZjBqZnBDLTlBMFluTDk4emdVTlVuZ1RDSjdtUEM2TjdLQ2hVZ0Rfal9yOTdRdFRyV19WUktLTjVHSW0zRE95SFJfZUgxY3ZPQXlpeFVQbTVNNUJpVllCVUpsTmlQTnZCd2g0UVZGTzRjSnB2NkJROUxxTHZDTGRTMXk4SUxGd3NuRUJiYw?oc=5"
         }
       ],
       "baseline": false
@@ -4497,47 +4539,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-30T22:12:41Z",
-      "lastAttemptAt": "2026-12-30T22:12:41Z",
+      "lastSuccessAt": "2026-12-31T06:46:16Z",
+      "lastAttemptAt": "2026-12-31T06:46:16Z",
       "outcome": "success",
       "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-30T22:12:41Z",
-      "lastAttemptAt": "2026-12-30T22:12:41Z",
+      "lastSuccessAt": "2026-12-31T06:46:16Z",
+      "lastAttemptAt": "2026-12-31T06:46:16Z",
       "outcome": "success",
-      "summary": "18 matched records; 0 source failures. Leads require review."
+      "summary": "19 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-30T22:12:41Z",
-      "lastAttemptAt": "2026-12-30T22:12:41Z",
-      "outcome": "success",
-      "summary": "33 matched records; 0 source failures. Leads require review."
+      "lastSuccessAt": "2026-12-31T06:46:16Z",
+      "lastAttemptAt": "2026-12-31T06:46:16Z",
+      "outcome": "partial",
+      "summary": "34 matched records; 2 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-30T22:12:41Z",
-      "lastAttemptAt": "2026-12-30T22:12:41Z",
+      "lastSuccessAt": "2026-12-31T06:46:16Z",
+      "lastAttemptAt": "2026-12-31T06:46:16Z",
       "outcome": "partial",
-      "summary": "21/21 public listing pages retrieved across 18/18 firms; 3 SK hynix listing matches; 1 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-29T11:17:55Z (review required). site search unavailable. This does not search the firms' entire websites."
+      "summary": "20/21 public listing pages retrieved across 17/18 firms; 3 SK hynix listing matches; 1 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-29T11:17:55Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-30T22:12:41Z",
-      "lastAttemptAt": "2026-12-30T22:12:41Z",
+      "lastSuccessAt": "2026-12-31T06:46:16Z",
+      "lastAttemptAt": "2026-12-31T06:46:16Z",
       "outcome": "success",
-      "summary": "46 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 45 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "40 Google Alerts entries examined across 7 feed(s); 1 unique solicitation candidates accepted; 39 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-30T22:12:41Z",
+    "lastAttemptAt": "2026-12-31T06:46:16Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "9c10297f8d2f354dc9d74d79a5eead364fbe68265d15d35da212798fa17bc928",
-      "lastChecked": "2026-12-30T22:12:41Z",
+      "lastChecked": "2026-12-31T06:46:16Z",
       "lastChanged": "2026-12-29T11:17:55Z"
     }
   }
