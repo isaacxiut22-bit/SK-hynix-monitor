@@ -2079,6 +2079,27 @@
       "baseline": false
     },
     {
+      "id": "filingnews-c25d4b41f25eddd3",
+      "tracker": "cases",
+      "title": "The big RAM suppliers fixed prices to screw over consumers, says new lawsuit that calls out Samsung, SK Hynix and Micron — but I don’t think it’s the solution we need - Yahoo Finance",
+      "entity": "SK hynix or subsidiary (media reference; verify role)",
+      "date": "2026-06-30",
+      "firstSeen": "2027-01-01",
+      "category": "Other Litigation",
+      "status": "Unverified filing report",
+      "forum": "Court and filing jurisdiction unverified",
+      "firm": "Yahoo Finance",
+      "summary": "The big RAM suppliers fixed prices to screw over consumers, says new lawsuit that calls out Samsung, SK Hynix and Micron — but I don’t think it’s the solution we need Yahoo Finance This is a media-source lead; verify court, docket number, party role and original filing.",
+      "scope": "May concern federal or state court; NOT identified from a court docket.",
+      "sources": [
+        {
+          "label": "Media filing report via Google News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1pUVW5zdXBlWEhwQS1ZWkdZS0tnSFFBMTFBdmMxcXM0d2tyZExMN2Q4cElnYmJJOGQzZnRDQ3pMaHRhRFZLLWMtUW85TnEwZlJGWDVjc18zekJ3X1VkMFJJMEVfUExRSUM4UTJPbEVibnM1NTZOdXlmLVlQeTRNWUZlRV80NkR3T01ZNUlTOWxnU2NNRUE?oc=5"
+        }
+      ],
+      "baseline": false
+    },
+    {
       "id": "filingnews-ad36aa86bb889c9e",
       "tracker": "cases",
       "title": "Samsung, Micron, and SK Hynix sued over artificial RAM shortage and price hikes - Gizmochina",
@@ -4581,47 +4602,47 @@
   ],
   "runs": {
     "cases": {
-      "lastSuccessAt": "2026-12-31T06:46:16Z",
-      "lastAttemptAt": "2026-12-31T21:56:28Z",
-      "outcome": "partial",
-      "summary": "60 matched records; 1 source failures. Leads require review."
+      "lastSuccessAt": "2027-01-01T07:12:22Z",
+      "lastAttemptAt": "2027-01-01T07:12:22Z",
+      "outcome": "success",
+      "summary": "80 matched records; 0 source failures. Leads require review."
     },
     "solicitations": {
-      "lastSuccessAt": "2026-12-31T21:56:28Z",
-      "lastAttemptAt": "2026-12-31T21:56:28Z",
+      "lastSuccessAt": "2027-01-01T07:12:22Z",
+      "lastAttemptAt": "2027-01-01T07:12:22Z",
       "outcome": "success",
-      "summary": "18 matched records; 0 source failures. Leads require review."
+      "summary": "16 matched records; 0 source failures. Leads require review."
     },
     "case_news": {
-      "lastSuccessAt": "2026-12-31T21:56:28Z",
-      "lastAttemptAt": "2026-12-31T21:56:28Z",
+      "lastSuccessAt": "2027-01-01T07:12:22Z",
+      "lastAttemptAt": "2027-01-01T07:12:22Z",
       "outcome": "success",
-      "summary": "33 matched records; 0 source failures. Leads require review."
+      "summary": "34 matched records; 0 source failures. Leads require review."
     },
     "law_firms": {
-      "lastSuccessAt": "2026-12-31T21:56:28Z",
-      "lastAttemptAt": "2026-12-31T21:56:28Z",
+      "lastSuccessAt": "2027-01-01T07:12:22Z",
+      "lastAttemptAt": "2027-01-01T07:12:22Z",
       "outcome": "partial",
-      "summary": "16/21 public listing pages retrieved across 14/18 firms; 2 SK hynix listing matches; 5 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-29T11:17:55Z (review required). This does not search the firms' entire websites."
+      "summary": "20/21 public listing pages retrieved across 17/18 firms; 3 SK hynix listing matches; 1 source issues. Lieff Cabraser: 1 standalone investigation page(s) matched. NAND checked directly. Last page text change: 2026-12-29T11:17:55Z (review required). This does not search the firms' entire websites."
     },
     "google_alerts": {
-      "lastSuccessAt": "2026-12-31T21:56:28Z",
-      "lastAttemptAt": "2026-12-31T21:56:28Z",
+      "lastSuccessAt": "2027-01-01T07:12:22Z",
+      "lastAttemptAt": "2027-01-01T07:12:22Z",
       "outcome": "success",
-      "summary": "61 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 58 rejected by keyword filter; 0 feed failures. Leads require review."
+      "summary": "63 Google Alerts entries examined across 7 feed(s); 2 unique solicitation candidates accepted; 60 rejected by keyword filter; 0 feed failures. Leads require review."
     }
   },
   "storageReady": false,
   "monitoring": {
     "deployed": true,
     "source": "zero-cost-public-source-discovery",
-    "lastAttemptAt": "2026-12-31T21:56:28Z",
+    "lastAttemptAt": "2027-01-01T07:12:22Z",
     "note": "Free-source discovery active: cases, case_news, solicitations, google_alerts, law_firms. State trial-court filing portals are not automatically searched."
   },
   "lieffPages": {
     "https://www.lieffcabraser.com/antitrust/nand-memory/": {
       "hash": "9c10297f8d2f354dc9d74d79a5eead364fbe68265d15d35da212798fa17bc928",
-      "lastChecked": "2026-12-31T21:56:28Z",
+      "lastChecked": "2027-01-01T07:12:22Z",
       "lastChanged": "2026-12-29T11:17:55Z"
     }
   }
